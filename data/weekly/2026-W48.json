@@ -1,0 +1,230 @@
+{
+  "week": "2026-W48",
+  "generated_at": "2026-11-24T03:43:24.522Z",
+  "items": [
+    {
+      "title_original": "LesionAgent: Training-Free Agentic Tumor Tracking and Response Assessment in Longitudinal CT",
+      "url": "https://arxiv.org/abs/2611.27876v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "referencia",
+      "synthesis_ptbr": "Um agente sem treinamento específico lê tomografias longitudinais usando modelos 3D congelados como ferramentas, inspeção por vistas com coordenadas e um motor determinístico de diretrizes para calcular as medidas, mantendo registro de cada lesão entre visitas. Concordou com radiologistas em 20 de 23 acompanhamentos clínicos, incluindo todas as mudanças de resposta, e reduziu falsos alarmes de progressão de 33 em 56 seguimentos (encadeamento por regras fixas dos mesmos modelos) para 2. O achado estrutural está na ablação: com o mesmo LLM e os mesmos modelos 3D, o F1 de detecção vai de 41% com um agente genérico para 78% com o harness, e um LLM de pesos abertos executável dentro do hospital sobe de 6% para 73%. Para decisão de investimento em IA aplicada, a consequência é direta — o ganho mensurável está na engenharia do arcabouço (ferramentas, verificação, cálculo determinístico), não na troca de modelo."
+    },
+    {
+      "title_original": "Can AI Generate Good Designs from Raw User Data?",
+      "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data",
+      "source": "Nielsen Norman Group",
+      "axis": "design-lideranca",
+      "tier": "referencia",
+      "synthesis_ptbr": "A NN/g comparou designs gerados por IA a partir de cerca de 100 comentários crus de usuários contra designs gerados a partir de achados e recomendações já sintetizados por um pesquisador, com prompt e design system idênticos, 8 designs por condição em duas tarefas e pontuação cega contra scorecard predefinido. A condição sintetizada atendeu 77,9% dos critérios contra 69,5% da crua (+8,4 pontos, p<0,001), com ganho de 11,4 pontos na tarefa de remarcação de voo: nenhum design alimentado por comentários crus mostrou o efeito do cancelamento nas milhas de fidelidade, enquanto todos os da condição sintetizada mostraram. A implicação para liderança de design é que o entregável de pesquisa passa a ser insumo de produção para a IA, o que reposiciona síntese e curadoria de conhecimento de UX como função crítica — e não como etapa opcional antes do Figma."
+    },
+    {
+      "title_original": "Designing Customization Journeys to Build More Valuable Customer Relationships",
+      "url": "https://sloanreview.mit.edu/article/designing-customization-journeys-to-build-more-valuable-customer-relationships",
+      "source": "MIT Sloan Management Review",
+      "axis": "produto-descoberta",
+      "tier": "referencia",
+      "synthesis_ptbr": "Hamilton e Kim tratam customização como jornada, não escolha pontual: nove anos de transações de um varejista de vestuário mostram que quem customizou ao menos uma vez voltou mais, comprou mais itens e gastou mais nos 24 meses seguintes, e três experimentos longitudinais randomizados (429, 440 e 378 participantes) afastam a explicação de autosseleção — os designados aleatoriamente para customizar avaliaram produto e varejista melhor e tiveram mais de duas vezes a chance de customizar novamente. A barreira é a primeira adoção: apenas 8% dos compradores do varejista customizaram em nove anos, e informar que outros clientes ficaram mais satisfeitos com o produto customizado praticamente dobrou a adesão (52% contra 28%). Para decisão de produto, isso converte customização em alavanca de retenção testável com baixo custo — visualização em tempo real das combinações, conjunto default limitado de opções com opt-in para mais, e refazer em vez de reembolsar — desde que a operação sustente o feito-sob-demanda, como a tecnologia de montagem da Sweetgreen, onde pedidos customizados foram cerca de 25% da receita em 2021."
+    },
+    {
+      "title_original": "How to Win Bots and Influence Purchases",
+      "url": "https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents",
+      "source": "a16z — Andreessen Horowitz",
+      "axis": "branding-tendencias",
+      "tier": "referencia",
+      "synthesis_ptbr": "Olivia e Justine Moore mediram 11.307 execuções completas de agentes a partir de 1.270 prompts (22/10 a 08/11/2026), mais 2.619 execuções de compra em ChatGPT, Gemini e Perplexity, para mapear como agentes descobrem e escolhem produtos. Os agentes avaliam listas curtas (a Muse costuma abrir cerca de três páginas de produto) e convergem entre si — produto escolhido por um agente tem 73% de chance de ser escolhido por outro; pagam prêmio por confiança, preferindo o vendedor mais confiável ao mais barato em 72% de 275 comparações reais de lojas, ignorando descontos abaixo de 10% e evitando os acima de 50%; e decidem pelo contexto da necessidade, com a Dyson vencendo 88% das execuções de uso diário para cabelo fino ou tingido e a Shark 91% dos pedidos genéricos. Operacionalmente isso redefine o 'ser encontrado': preço, frete, devolução, garantia e estoque precisam ser legíveis na página, presença em marketplaces importa (quase um terço do gasto entre os 50 maiores comerciantes vai a agregadores) e login obrigatório interrompeu todas as execuções de checkout, contra 81% de conclusão onde havia compra como convidado. Os próprios autores ressalvam que o dado de gasto inclui compras apenas 'facilitadas' por agentes e que as amostras variam entre experimentos."
+    },
+    {
+      "title_original": "Management consulting is not a thin wrapper on intelligence",
+      "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+      "source": "AI as Normal Technology",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "Moshtagi e Kapoor usam consultoria como caso-teste contra a tese de que trabalho de conhecimento é casca fina sobre inteligência: o cliente paga por análise, julgamento, coordenação, credibilidade e accountability, e conselho estratégico é um bem de crédito cuja qualidade é difícil de julgar mesmo após a entrega — o que dificulta treinar IA no resultado. A evidência é de dois tipos: ondas tecnológicas anteriores criaram trabalho de implementação (a receita de e-business da KPMG foi de US$ 678 mi no FY1999 para US$ 1,11 bi no FY2000) e a demanda atual cresce (gasto em consultoria estratégica +2,3% em 2025 e ~4% projetado para 2026; Accenture com US$ 2,7 bi de receita em IA avançada no FY2025, cerca do triplo do ano anterior), enquanto o experimento da BCG em 2023 mostrou consultores com GPT-4 mais de 25% mais rápidos e com mais qualidade. A consequência estratégica é que a parte automatizável comoditiza e o valor migra para execução organizacional — exatamente o obstáculo que a pesquisa da BCG aponta como principal travessia para escalar IA."
+    },
+    {
+      "title_original": "Do LLM Agents Compromise Like Humans? Risk and Responsibility in Dyadic Decision-Making",
+      "url": "https://arxiv.org/abs/2611.29069v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "Okada, Garg, Deng e Mobbs parearam agentes LLM com preferências de risco sistematicamente variadas em uma tarefa repetida de decisão conjunta já aplicada antes a humanos, o que permite comparação direta de mecanismo e não só de desfecho. Os agentes convergem para a escolha do parceiro como humanos, mas por dinâmica diferente: praticamente não há ajuste recíproco, o peso da recompensa é maior e a atribuição de responsabilidade fica desacoplada do comportamento de compromisso, com viés modulado pela valência do resultado de forma distinta da humana. Para quem desenha sistemas em que agentes decidem junto com pessoas, o alerta é metodológico — resultado social equivalente não implica processo equivalente, logo validar agentes por desfecho agregado esconde o mecanismo que falhará fora da distribuição testada. É preprint aceito no workshop SocialAgent do NeurIPS 2026 e o resumo não publica tamanhos de efeito."
+    },
+    {
+      "title_original": "5 Ways You’re Misusing ICE Scoring",
+      "url": "https://itamargilad.com/ice-antipatterns",
+      "source": "Itamar Gilad",
+      "axis": "produto-descoberta",
+      "tier": "citada",
+      "synthesis_ptbr": "Gilad desmonta cinco usos indevidos do ICE a partir de anos de prática e ensino: atribuir confiança sem evidência (pitch, alinhamento com tendência ou opinião sênior não são evidência, e ideia nova deve começar com confiança baixíssima), tratar a planilha ordenada como decisão, derivar roadmap fixo de 3 a 12 meses de notas que caem conforme a ideia é validada, mover a trave somando benefícios secundários para salvar ideia com nota baixa, e pontuar centenas de ideias em maratonas que terminam no abandono do método. O contraponto é operacional e específico: uma métrica concreta por ideia mais métricas de guarda-corpo a testar na validação, triagem de minutos por ideia feita por PM e tech leads, lista de candidatas limitada a 30-40, e comparação por dimensão (impacto, facilidade, confiança) em vez de nota total — que só é comparável entre ideias de confiança semelhante. A consequência para times que priorizam por score é usar ICE como estrutura de discussão durante o discovery e decidir delivery apenas após validação suficiente."
+    },
+    {
+      "title_original": "Shared Understanding in Human-AI Teams: Coordination Continuity in Evolving Work",
+      "url": "https://arxiv.org/abs/2611.27746v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "design-lideranca",
+      "tier": "citada",
+      "synthesis_ptbr": "Lindley, Burlin, Poelitz, Tankelevitch e Banks nomeiam 'continuidade de coordenação' — a medida em que colaboradores sustentam uma base viável de ação interdependente conforme o trabalho avança — e mostram por que, em fluxos longos e assíncronos com agentes, acesso compartilhado à informação não garante base compartilhada de ação: metas, planos e papéis persistem enquanto seu significado muda. A partir de dois estudos qualitativos de equipes e de um caso reflexivo do próprio ambiente baseado em repositório, propõem três elementos (representações duráveis do trabalho colaborativo, propriedades relativas de coordenação que permitem interpretá-las no momento, e mecanismos para entender e alterar o status dessas representações) mais a heurística construir-agir-derivar-reconstruir, com 'momentos consequentes' marcando quando a base precisa ser reconstruída. Para liderança de design na era da IA, o alvo de projeto deixa de ser a interface da tarefa e passa a ser a infraestrutura que torna o estado do trabalho interpretável e editável por humanos e agentes."
+    },
+    {
+      "title_original": "Web Accessibility Lawsuits in 2026: How to Reduce Risk",
+      "url": "https://www.levelaccess.com/blog/2024-u-s-web-accessibility-litigation-key-trends-and-strategies-for-mitigating-risk",
+      "source": "Level Access",
+      "axis": "acessibilidade",
+      "tier": "citada",
+      "synthesis_ptbr": "O levantamento compila 3.117 ações federais de acessibilidade web sob o Título III da ADA em 2025 — alta de 27% sobre as 2.452 de 2024, com a fatia de casos de site subindo de 28% para 36% das ações federais — e mais de 5.000 somando cortes estaduais, com Illinois acima de 500 ações em 2026 e Missouri e Minnesota com mais de 300 empresas visadas cada. Mais relevante que o volume é a virada processual e normativa: em Jones v. Moscot.com (S.D.N.Y., 05/03/2026) o caso foi extinto por perda de objeto porque a empresa comprovou programa contínuo com auditorias, testes, registros de remediação e monitoramento, enquanto Missouri (SB 907), Utah (SB 68) e Geórgia (HB 1470) criaram janelas de 90 dias para correção com sanções a quem insista na ação após a remediação. No lado da norma, a EN 301 549 V4.1.1 (set/2026) se alinha à WCAG 2.2 AA e o Título II exige WCAG 2.1 AA com prazos de 26/04/2027 e 26/04/2028 — ou seja, o ativo jurídico passa a ser a prova documentada de processo contínuo, não o laudo pontual."
+    },
+    {
+      "title_original": "What the simplest brands do differently",
+      "url": "https://www.siegelgale.com/what-the-simplest-brands-do-differently",
+      "source": "Siegel+Gale",
+      "axis": "branding-tendencias",
+      "tier": "citada",
+      "synthesis_ptbr": "O estudo World's Simplest Brands: B2B Edition ouviu mais de 2.000 decisores B2B nos EUA e no Reino Unido sobre 80 marcas em serviços financeiros, tecnologia, indústria e saúde, e quantifica o retorno da simplicidade: marcas mais simples têm 51% mais chance de serem confiadas a fazer a coisa certa, 65% mais chance de receber o benefício da dúvida em crise e 67% mais desejabilidade como parceiro de negócio. Os drivers variam por setor — direção clara é o primeiro em indústria e sistemas de saúde, 'soar distinto' lidera em tecnologia e, em serviços financeiros, três dos cinco principais drivers tratam de como a marca se distingue — o que contraria a leitura de simplicidade como mera redução estética. O caminho operacional é organizar a oferta pela necessidade do cliente e não pela estrutura interna (a HPE reduziu de 33 para seis marcas principais) e sustentar a direção escolhida com compromissos concretos; a pesquisa é proprietária e o artigo não publica a metodologia detalhada nem efeitos sobre receita."
+    },
+    {
+      "title_original": "Most Unicorns Are Worth More Than Their Last Funding-Round Valuations, Crunchbase Estimates",
+      "url": "https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase",
+      "source": "Crunchbase News",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "O Current Valuation Model da Crunchbase — modelo proprietário de machine learning que parte do último post-money de cada empresa e estima a variação desde a rodada, cobrindo cerca de 230 mil empresas privadas financiadas — eleva o valor combinado dos mais de 1.900 unicórnios de aproximadamente US$ 9 tri em último valuation reportado para cerca de US$ 11 tri. A distribuição importa mais que o agregado: cerca de 24 empresas ganharam mais de US$ 10 bi e 484 entre US$ 1 bi e US$ 5 bi, enquanto 236 (cerca de 12% do board) caíram mais de US$ 100 mi, somando US$ 326 bi de queda; Thinking Machines Lab passaria de US$ 12 bi para US$ 40 bi estimados e Sierra de quase US$ 16 bi para US$ 31,5 bi. Para quem lê sinal de capital, a utilidade é tratar marcação privada como estimativa e não como preço — a própria Crunchbase ressalva que só rodadas futuras, secundários, listagens e M&A dirão quanto dos cerca de US$ 2 tri de alta estimada se realiza."
+    },
+    {
+      "title_original": "What The Telecom Bust Taught Me About AI’s Debt Boom",
+      "url": "https://news.crunchbase.com/venture/telecom-bust-ai-startup-debt-boom-spreng-runway-growth",
+      "source": "Crunchbase News",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "David Spreng, que viveu o estouro das telecoms como VC e hoje empresta a empresas de tecnologia em crescimento, argumenta que o buildout de IA migrou de equity para dívida e repete o encadeamento da bolha de telecom: valuation justifica empréstimo, empréstimo constrói capacidade, capacidade é lida como prova de que o valuation estava certo. Os números do lado do crédito: a Meta vendeu US$ 30 bi em bonds em out/2025 e mais US$ 25 bi em abr/2026 — com investidores exigindo prêmio maior na segunda emissão —, um bond de US$ 27 bi financiou o campus de data center da Louisiana e o Morgan Stanley projeta cerca de US$ 3 tri em infraestrutura até 2028, com apenas metade vinda de caixa próprio; a comparação é com o US$ 1 tri de dívida que o setor de telecom carregava em 2002, quando o tráfego crescia cerca de uma vez por ano e não dobrava a cada 100 dias como se prometia. A tese não é prever o estouro, e sim que a estrutura de capital decide quem sobrevive se a demanda chegar depois do cronograma da dívida: equity absorve erro de prazo, dívida não — e correções em capacidade financiada por dívida vêm por reestruturação, não por remarcação gradual."
+    },
+    {
+      "title_original": "The 10x Wall",
+      "url": "https://tomtunguz.com/the-10x-wall",
+      "source": "Tomasz Tunguz",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "Tunguz tabula que, acima de US$ 1 tri de valor de empresa, o mercado público deixa de pagar por crescimento de receita: Anthropic (EV US$ 1,30 tri) e SpaceX (US$ 1,71 tri) negociam ao mesmo múltiplo de 9,5x receita futura apesar de crescimentos projetados de 288% e 466%, enquanto Microsoft, Google, Meta e Amazon se concentram numa faixa estreita de 20x a 26x lucros. O mecanismo proposto é que essa faixa de P/L limita o múltiplo de receita a algo entre 5x e 10x conforme a margem líquida, o que implica fim da expansão de múltiplo nesse patamar — o retorno passa a depender de crescer para dentro do próprio lucro, e margem deixa de ser detalhe para virar a variável de avaliação. Os dados são compilados de terceiros (Koyfin, S&P Global via stockanalysis.com, CNBC e o 10-Q da SpaceX encerrado em 30/09/2026): é análise do autor, não apuração primária."
+    },
+    {
+      "title_original": "The Key Numbers I’m Watching As Anthropic Makes Its IPO Debut",
+      "url": "https://news.crunchbase.com/ai/anthropic-ant-ipo-revenue-growth-risks-s1-analysis",
+      "source": "Crunchbase News",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "A leitura do S-1 da Anthropic fixa números que servem de régua para o ciclo: US$ 17 bi de receita no 3T26 (12x o 3T25, partindo de zero no 1T23), 11.900 empresas gastando mais de US$ 100 mil em 12 meses (também 12x em um ano), mais de 1.900 clientes acima de US$ 1 mi, 250 acima de US$ 10 mi e US$ 6,6 mi de receita por funcionário em 30/09/2026. Do outro lado do balanço estão US$ 895,4 bi em compromissos de compra e locação de computação, dos quais US$ 447,5 bi vencem até o fim de 2030, contra mais de US$ 100 bi em caixa e um IPO que busca cerca de US$ 100 bi a um valuation de aproximadamente US$ 1,4 tri (contra US$ 965 bi na Série H de maio de 2026). O item a observar, segundo o autor, é se a demanda por Claude e Claude Code se consolida como negócio durável no ritmo desses compromissos; entre os riscos citados está o receio de clientes de que dados compartilhados treinem modelos que concorram com seus produtos — questão de governança de dados, não apenas de mercado."
+    },
+    {
+      "title_original": "What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics?",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics",
+      "source": "Liberty Street Economics — Federal Reserve Bank of New York",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "Dawson, Higgins e Kim usam as 16 maiores economias avançadas entre 2014 e 2025, com medianas de uma amostra de 36, para testar o que espera a oferta de trabalho americana: a população em idade ativa dos EUA cresceu 3,0% e a força de trabalho 9,6%, enquanto a mediana das avançadas perdeu 1,4% de população em idade ativa — e o Japão, com queda de 6,7%, ainda ampliou a força de trabalho em 6,0% via participação. A margem restante é finita e mensurável: a participação de 15 a 64 anos nos EUA era de 75% em 2025 contra mediana de 78,6% nas avançadas, e levá-la aos cerca de 85% da fronteira equivaleria a ampliar em aproximadamente 13% a população ativa engajada; a Coreia, já na fronteira entre os 'jovens idosos', deve ver o indicador no pico por volta de 2028. Como toda economia avançada que cresceu em idade ativa registrou imigração líquida substancial, os autores concluem que a oferta futura de trabalho depende crescentemente de escolhas de política sobre imigração e participação — o teto de mão de obra contra o qual qualquer tese de automação será avaliada."
+    },
+    {
+      "title_original": "SkillLens: An Interactive Human-LLM System for Diagnosing and Refining Agent Skills",
+      "url": "https://arxiv.org/abs/2611.28706v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "solida",
+      "synthesis_ptbr": "O SkillLens ataca um problema operacional de quem mantém agentes em produção: ligar cada revisão de uma skill reutilizável à mudança de comportamento e de resultado, evidência hoje fragmentada entre versões, casos de avaliação e traces de execução. O sistema encadeia variação de desempenho, transição de casos, diff da skill, sequência de invocações, traces e saídas em um fluxo recuperável, com explicações e refinamentos gerados por modelo mantidos sob revisão humana; um estudo formativo com cinco desenvolvedores e pesquisadores identificou os três gargalos (priorizar falhas, reconstruir evidência por caso, preservar contexto entre revisões) e um estudo entre sujeitos com 20 participantes comparou o sistema a uma linha de base, reportando diagnóstico mais usável e menos custoso. O resumo não publica resultados quantitativos nem testes estatísticos, então o valor está no desenho do artefato — tratar skill de agente como código versionado com evidência anexada — e não na magnitude do ganho."
+    },
+    {
+      "title_original": "Beyond Self-Critique: Epistemic Convergence Control for Multi-Agent Research Verification",
+      "url": "https://arxiv.org/abs/2611.27839v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "solida",
+      "synthesis_ptbr": "O artigo formaliza por que debate multiagente instanciado a partir do mesmo modelo base carrega viés de autocrítica de forma estrutural (os papéis compartilham as mesmas representações latentes) e propõe três correções: papéis assimétricos com diretivas epistêmicas opostas (Advogado, Cético, Árbitro), um critério de parada ancorado em evidência (Belief-Delta) e verificação que amarra cada afirmação sustentada a um trecho literal da literatura, auditado por classificador NLI independente. Em 200 execuções sobre 40 hipóteses com DeepSeek-R1-32B, a similaridade entre embeddings de papel caiu para 0,852 contra 0,918 do debate simétrico (p=5,82×10⁻⁸), as afirmações contestadas subiram de 15,4% para 22,0%, a sobre-iteração foi a 0,0% contra 62,5% do protocolo de três rodadas fixas e as chamadas ao LLM caíram 2,4x. A honestidade do resultado é parte do valor: a taxa de alucinação (21,7% contra 25,9% do crítico Self-Refine, p=0,61) é estatisticamente indistinguível, logo o ganho demonstrado é de custo, diversidade de papéis e rastreabilidade — não de acurácia."
+    },
+    {
+      "title_original": "Information Design applied to Healthcare: an overview of Brazilian research on medication leaflets",
+      "url": "https://infodesign.emnuvens.com.br/infodesign/article/view/1340",
+      "source": "InfoDesign — Revista Brasileira de Design da Informação",
+      "axis": "design-lideranca",
+      "tier": "solida",
+      "synthesis_ptbr": "Revisão sistemática de 41 artigos, identificados via Connected Papers e complementados por Google Scholar, mapeia a pesquisa brasileira sobre bulas de medicamento e formatos correlatos pela ótica do design da informação e localiza dois vazios: a faixa de públicos-alvo estudada é estreita e os estudos se concentram quase exclusivamente na bula, ignorando itens como embalagem e cartela. Para quem trata compreensão de informação crítica como problema de projeto, o achado delimita onde a evidência nacional não existe — justamente nos artefatos que o paciente manipula no momento de tomar o medicamento. Vale como mapa de lacuna de pesquisa, não como evidência sobre o que funciona.",
+      "latam_note": "Delimita onde falta evidência brasileira sobre compreensão de bulas e aponta embalagem e cartela como os artefatos que a pesquisa nacional ainda não estudou."
+    },
+    {
+      "title_original": "Inside the AI software factory: Where accessibility is won or lost",
+      "url": "https://www.deque.com/blog/inside-the-ai-software-factory-where-accessibility-is-won-or-lost",
+      "source": "Deque Systems",
+      "axis": "acessibilidade",
+      "tier": "solida",
+      "synthesis_ptbr": "Dylan Barrell, CTO da Deque, propõe tratar acessibilidade como propriedade imposta continuamente pelo pipeline nas 'fábricas de software' com agentes: o ticket de interface nomeia o alvo de conformidade (por exemplo WCAG 2.2 AA) e os critérios aplicáveis, checagens verificáveis ficam com regras determinísticas (axe-core, regras de lint, testes fixos) e a IA fica reservada ao julgamento, com testes de integração porque agentes tendem a perder problemas entre componentes e com registros de teste guardados em sistema fora do alcance do agente e atados ao código efetivamente mesclado. O dado mais útil é o desalinhamento que a pesquisa da Deque relata: 88% dos líderes de engenharia dizem ter alta confiança de que o código gerado por IA é acessível, enquanto 64% apontam acessibilidade como um dos principais causadores de retrabalho pós-produção. A comparação de ferramentas citada (69% dos defeitos de baseline detectados pelo produto pago contra 50% do open source) é teste interno preliminar do próprio fornecedor e deve ser lida como evidência de parte interessada."
+    }
+  ],
+  "convergences_ptbr": "O modelo mental que mais se repete nesta semana é o deslocamento do ganho do modelo para o arcabouço que o cerca. No LesionAgent, o mesmo LLM e os mesmos modelos 3D vão de 41% a 78% de F1 de detecção conforme o harness, e um modelo de pesos abertos executável dentro do hospital salta de 6% para 73%; no estudo controlado da NN/g, a IA atende 8,4 pontos percentuais a mais dos critérios de design quando recebe achados sintetizados em vez de comentários crus; no controle de convergência epistêmica, trocar iteração fixa por regra de parada ancorada em evidência corta 2,4x as chamadas ao modelo; e o SkillLens trata a skill do agente como artefato versionado com evidência anexada. São quatro corpos de evidência independentes apontando para a mesma conclusão operacional: o investimento com retorno mensurável está em contexto, verificação e processo de revisão — o que recoloca pesquisa, síntese e documentação como infraestrutura de produção, e não como etapa preliminar ao desenho.\n\nO segundo nódulo atravessa eixos que raramente se encontram: a prova auditável virou o ativo. Em agentes, a verificação amarra cada afirmação a um trecho literal da literatura auditado por classificador independente, e o SkillLens existe para reconstruir evidência por caso entre revisões. Em acessibilidade, a Deque recomenda manter registros de teste em sistema fora do alcance do agente e atados ao código mesclado, e o caso Jones v. Moscot.com mostra que foi a existência documentada de um programa contínuo — auditorias, testes, remediação, monitoramento — que extinguiu a ação por perda de objeto, enquanto Missouri, Utah e Geórgia legislaram janelas de 90 dias para correção. Em capital, a estimativa de valor privado da Crunchbase é explicitamente modelo e não preço, e os US$ 895,4 bi de compromissos de computação da Anthropic passam a ser confrontáveis com receita auditada. A consequência é simétrica nos três eixos: o entregável que protege a decisão deixa de ser o laudo pontual e passa a ser o rastro contínuo.\n\nO ciclo de retroalimentação aparece completo no corpus. O capital se endivida para construir capacidade (Meta com US$ 55 bi em bonds em duas emissões entre out/2025 e abr/2026, cerca de US$ 3 tri de infraestrutura projetados até 2028 com apenas metade vinda de caixa próprio); a capacidade se converte em ferramenta vendida em escala (US$ 17 bi de receita trimestral da Anthropic, 11.900 empresas acima de US$ 100 mil por ano); a ferramenta cria prática organizacional que não se automatiza sozinha — e é aí que a receita de consultoria em IA cresce, porque o obstáculo que a própria pesquisa da BCG aponta para escalar IA é execução organizacional; e a prática devolve métricas novas, de US$ 6,6 mi de receita por funcionário à faixa de 20x a 26x lucros que funciona como teto de múltiplo acima de US$ 1 tri de valor de empresa. Cada elo dessa cadeia é lido por um eixo diferente do feed; juntos, descrevem uma única tese sobre onde o retorno da IA ainda não apareceu — e o estudo do Fed de Nova York adiciona o limite físico do ciclo, ao medir em participação e imigração o teto finito de oferta de trabalho contra o qual qualquer promessa de automação será avaliada.\n\nDois contrapesos fecham a semana. O primeiro é o atrito humano que não cede ao arcabouço: conselho estratégico é bem de crédito cuja qualidade não se verifica nem depois da entrega, acesso compartilhado à informação não produz base compartilhada de ação em fluxos assíncronos longos, e agentes que convergem como humanos o fazem sem ajuste recíproco e com atribuição de responsabilidade desacoplada do comportamento. O segundo é que confiança deixou de ser discurso e virou variável mensurável de mercado: agentes de compra preferem o vendedor mais confiável ao mais barato em 72% das comparações reais e evitam descontos acima de 50%, enquanto marcas B2B mais simples têm 51% mais chance de serem confiadas e 67% mais desejabilidade comercial — a mesma propriedade que o eixo de acessibilidade mede como risco jurídico e o eixo de capital como prêmio exigido na segunda emissão de bonds. Registre-se, por honestidade do corpus: dez fontes falharam na coleta desta semana e três das publicações brasileiras que chegaram à verificação retornaram HTTP 403, de modo que a lente LATAM desta edição se sustenta em um único item.",
+  "tensions": [
+    {
+      "title_ptbr": "Até onde o arcabouço de agentes substitui julgamento humano",
+      "side_a": "A engenharia do harness já alcança desempenho de especialista em decisão de alto risco: o LesionAgent concordou com radiologistas em 20 de 23 acompanhamentos clínicos e derrubou falsos alarmes de progressão de 33/56 para 2, com o próprio arcabouço (e não o LLM) respondendo pelo ganho — F1 de 41% para 78% com o mesmo modelo. No design, a IA alimentada com achados já sintetizados atendeu 77,9% dos critérios contra 69,5%, sugerindo que o humano é necessário a montante, como produtor de contexto, mais do que na execução.",
+      "side_b": "O resíduo não é de contexto, é de natureza do trabalho: consultoria mostra que o cliente paga por julgamento, coordenação, credibilidade e accountability num bem de crédito cuja qualidade não se verifica nem após a entrega, o que impede treinar IA no resultado. Em fluxos assíncronos longos, acesso compartilhado à informação não garante base compartilhada de ação, e a base precisa ser reconstruída em momentos consequentes; e agentes que convergem como humanos o fazem sem ajuste recíproco e com responsabilidade desacoplada do compromisso — desfecho igual por mecanismo diferente.",
+      "refs": [
+        "https://arxiv.org/abs/2611.27876v1",
+        "https://www.nngroup.com/articles/raw-data-vs-synthesized-data",
+        "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+        "https://arxiv.org/abs/2611.27746v1",
+        "https://arxiv.org/abs/2611.29069v1"
+      ]
+    },
+    {
+      "title_ptbr": "Quem está precificando a IA corretamente: mercado público ou marcação privada",
+      "side_a": "O mercado público impõe teto. Acima de US$ 1 tri de valor de empresa, Anthropic e SpaceX negociam ao mesmo 9,5x receita futura apesar de 288% e 466% de crescimento projetado, e as hiperescaladoras se concentram em 20x a 26x lucros — faixa que limita o múltiplo de receita a 5x-10x conforme a margem. Pelo lado do crédito, o buildout migrou para dívida (US$ 55 bi em bonds da Meta, bond de US$ 27 bi para um campus de data center, ~US$ 3 tri projetados até 2028 com metade fora do caixa próprio), e dívida não absorve erro de cronograma como equity.",
+      "side_b": "A marcação privada aponta valor não realizado, não excesso. O modelo da Crunchbase estima que o conjunto de mais de 1.900 unicórnios vale cerca de US$ 11 tri contra US$ 9 tri do último valuation reportado, com 24 empresas ganhando mais de US$ 10 bi e casos como Thinking Machines Lab de US$ 12 bi para US$ 40 bi estimados. E a demanda tem lastro auditável: US$ 17 bi de receita trimestral da Anthropic (12x em um ano), 11.900 empresas acima de US$ 100 mil anuais e US$ 6,6 mi de receita por funcionário.",
+      "refs": [
+        "https://tomtunguz.com/the-10x-wall",
+        "https://news.crunchbase.com/venture/telecom-bust-ai-startup-debt-boom-spreng-runway-growth",
+        "https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase",
+        "https://news.crunchbase.com/ai/anthropic-ant-ipo-revenue-growth-risks-s1-analysis"
+      ]
+    }
+  ],
+  "feedback_processed": [],
+  "fetch_report": {
+    "failed_sources": [
+      {
+        "id": "import-ai-jack-clark",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "the-beautiful-mess-john-cutler",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "latitud-newsletter",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "jakob-nielsen-ux-tigers",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "the-convivial-society",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "w3c-wai-news",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "reinaldo-ferraz",
+        "error": "fetch failed"
+      },
+      {
+        "id": "branding-strategy-insider",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "lavca",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "clouded-judgement",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}

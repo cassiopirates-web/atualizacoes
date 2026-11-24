@@ -33,3 +33,13 @@ jobs:
           claude_args: |
             --allowedTools "Read,Write,Edit,Glob,Grep,WebFetch,Bash(git:*),Bash(gh issue:*),Bash(node:*)"
             --model claude-opus-5
+      - name: Diagnóstico da falha
+        if: failure()
+        run: |
+          node -e '
+            const fs = require("fs");
+            const f = process.env.RUNNER_TEMP + "/claude-execution-output.json";
+            if (!fs.existsSync(f)) { console.log("Sem log de execução do Claude."); process.exit(0); }
+            const r = JSON.parse(fs.readFileSync(f, "utf8")).filter(m => m.type === "result").pop() || {};
+            console.log(JSON.stringify({ subtype: r.subtype, api_error_status: r.api_error_status, terminal_reason: r.terminal_reason, result: r.result, errors: r.errors }, null, 2));
+          '

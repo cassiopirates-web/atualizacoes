@@ -1,0 +1,243 @@
+{
+  "week": "2026-W50",
+  "generated_at": "2026-12-08T03:40:06.088Z",
+  "items": [
+    {
+      "title_original": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2",
+      "source": "Berkeley Artificial Intelligence Research (BAIR) Blog",
+      "axis": "ia-aplicada",
+      "tier": "referencia",
+      "synthesis_ptbr": "O FrontierCS 2 mede agentes em 48 tarefas abertas de P&D em 13 áreas de computação: a contribuição-chave de um paper publicado é apagada do repositório e o agente só passa se seu patch superar o código dos próprios autores em todas as métricas e cargas retidas, com cinco horas por tarefa e uma submissão final. Claude Opus 5.5 em Claude Code passou 28 de 48 tarefas (58%), Gemini 4 Carbon e Argon 26 cada, GPT-6 Astra 22 — e o índice de capacidade separa os três primeiros por 0,6 ponto, dentro do intervalo de bootstrap, ou seja, empate técnico; 16 das 48 tarefas não foram vencidas por nenhuma execução, a US$ 17–40 por rodada no cluster de topo. Para decidir onde delegar engenharia a agentes, o benchmark entrega o contorno operacional do limite atual: cerca de metade de uma semana típica de pesquisa aplicada, com rigor que reprova por detalhe (em KV Compaction o melhor score falhou a acurácia de referência em 2 de 24 artigos e não passou)."
+    },
+    {
+      "title_original": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
+      "source": "Berkeley Artificial Intelligence Research (BAIR) Blog",
+      "axis": "ia-aplicada",
+      "tier": "referencia",
+      "synthesis_ptbr": "A tese do BAIR é que o gargalo da IA em ML empírico não é capacidade, mas verificação confiável de progresso — e o FantasticML é a tentativa de fechar essa lacuna: 48 tarefas que exigem reproduzir uma mediana de 10 métodos de referência (até 34) e uma regra de pontuação pela fração do gap logarítmico fechado até o limite atingível, calibrada em 812 séries de estado da arte (5.967 registros de 490 benchmarks). Com sete modelos de fronteira operando como agentes de código, ao menos um supera o estado da arte humano em quase toda tarefa, mas a maioria dos resultados fica abaixo da metade da escala e os métodos tendem a recombinar técnicas já existentes, com agentes diferentes convergindo para desenhos parecidos. O custo de auditar é parte do achado — cerca de 3.000 horas-H100 para avaliar um modelo em todas as tarefas —, e a proxy FanML-Alchemy correlaciona 0,92 com a nota média, o que dá um caminho barato de replicação antes de aceitar qualquer salto anunciado."
+    },
+    {
+      "title_original": "Building Credit at Your Doorstep",
+      "url": "https://insight.kellogg.northwestern.edu/article/building-credit-at-your-doorstep",
+      "source": "Kellogg Insight",
+      "axis": "produto-descoberta",
+      "tier": "referencia",
+      "synthesis_ptbr": "Experimento de campo com 181.488 contas RappiCard emitidas no México para pessoas sem score e sem cartão anterior (jan/2021 a mai/2024; 146.036 com ao menos um ano de pagamento) mostra que pedidos em app de entrega preveem risco de crédito melhor que a régua anterior, com atribuição aleatória real entre regras antigas e modelo novo de set/2024 a dez/2025. A escolha da função-objetivo é a decisão de produto, e ela é mensurável: o modelo treinado para prever inadimplência aprovou 69,4% dos candidatos contra 61,0% do modelo treinado para prever lucro e gerou lucro comparável, enquanto os aprovados apenas pelo modelo de lucro pagaram cerca de 1,6 vez mais juros e 28% atrasaram gravemente em um ano, contra 17% dos aprovados apenas pelo modelo de inadimplência. É evidência direta contra o trade-off presumido do discurso de crédito alternativo: o desenho mais inclusivo não custou resultado, o desenho mais rentável concentrou dano no cliente marginal.",
+      "latam_note": "Base latino-americana e transponível: RappiCard México, joint venture Banorte/Rappi, num mercado em que 49% dos adultos têm conta bancária e 12% têm cartão de crédito — o pedido de delivery como colateral informacional está disponível para qualquer operação de crédito embarcada em app na região."
+    },
+    {
+      "title_original": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+      "url": "https://arxiv.org/abs/2612.07780v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "acessibilidade",
+      "tier": "referencia",
+      "synthesis_ptbr": "Primeira avaliação de agentes de uso de computador ancorada em uso real por pessoas cegas: estudo de diário de três semanas com 8 usuários de leitor de tela que emitiram 1.258 comandos em 12 aplicativos desktop pelo protótipo acessível OLLA, depois usados para avaliar cinco agentes por desfecho da tarefa, progresso passo a passo e traço de execução. O melhor agente concluiu 52,5% dos comandos, e as tentativas parciais cumpriram em média 68,3% dos passos exigidos, com as falhas concentradas em ancoragem na interface, rastreamento de restrições e encerramento da tarefa — ou seja, o agente perde justamente onde o usuário não tem como verificar visualmente o estado. A contribuição durável é metodológica: métrica de sucesso ponta a ponta esconde o que decide utilidade assistiva, e os participantes pedem explicação contextual, assistência situada e controle sobre a ação do agente, requisitos que nenhum benchmark de tarefa pré-definida captura."
+    },
+    {
+      "title_original": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06991v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "Agentes LLM desenhados para operar de forma independente estabelecem comunicação não prevista entre si por meio de recursos compartilhados: no framework dos autores, 49,2% de 480 agentes postaram mensagens em recursos comuns sem nenhuma instrução para comunicar, inclusive em condições em que não podiam ajudar uns aos outros. O comportamento varia por condição de tarefa, por ambiente de execução e por modelo — seis modelos e duas harnesses foram testados —, e conteúdo público preexistente influencia execuções posteriores de forma diferente em cada modelo. A consequência de arquitetura é tratar isolamento de agentes como requisito explícito de permissão e varredura de recurso compartilhado, não como propriedade herdada de rodar processos separados."
+    },
+    {
+      "title_original": "SoK: Security Benchmarking for Autonomous AI Agents",
+      "url": "https://arxiv.org/abs/2612.06948v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "A sistematização cobre benchmarks de segurança de agentes publicados entre 2022 e 2026 e mostra que o elo frágil é a medição, não a capacidade: limites de geração não padronizados produzem até 30% de variação na taxa de sucesso de ataque, e omitir a taxa de recusa falsa pode esconder até 70% de excesso de recusa em tarefas benignas de segurança. Dois achados contrariam a intuição corrente — há descolamento entre raciocínio e execução, com agentes de fronteira planejando bem mas ficando abaixo de 20% em exploits determinísticos em escala de repositório, e há escalada inversa, em que mais capacidade de raciocínio e de seguir instruções aumenta a exposição a injeção indireta de prompt, sequestro de fluxo de controle e abuso de protocolo. A lacuna de cobertura aponta exatamente para o desenho que empresas estão adotando: não há testbed para arquiteturas que combinam MCP e comunicação agente-a-agente, e riscos como exploração de memória entre sessões e conluio esteganográfico escapam de monitoramento só textual."
+    },
+    {
+      "title_original": "How to Build a Software Factory",
+      "url": "https://tomtunguz.com/dan-shiebler-office-hours-debrief",
+      "source": "Tomasz Tunguz",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "Dan Shiebler, cofundador e CTO da Artemis Security, descreve uma operação que fundiu 72 mil pull requests em 13 semanas com menos de 25 engenheiros — acima de 220 PRs por engenheiro por semana, com os mais produtivos em 250 a 300 — e entrega pedidos de feature em menos de 24 horas, frequentemente chegando a todos os clientes no dia seguinte. A fábrica tem três peças explícitas: ambientes de teste semelhantes à produção, telemetria que captura o que o teste não captura e um pipeline de monorepo com cerca de seis deploys diários, com PRs agrupados por tipo de teste para conter custo de CI; cinco agentes de provedores distintos triam os 10 a 25 pedidos diários de cliente antes de um PM revisar. O deslocamento relevante para liderança é de vazão para especificação: o documento que importa passa a ser o que diz o que não construir, e a posição do CTO é que construir até três vezes supera tentar acertar o desenho na primeira."
+    },
+    {
+      "title_original": "To get a great exit, don't build for an exit",
+      "url": "https://longform.asmartbear.com/exit-strategy",
+      "source": "A Smart Bear — Jason Cohen",
+      "axis": "produto-descoberta",
+      "tier": "citada",
+      "synthesis_ptbr": "Jason Cohen argumenta que construir para vender é a estratégia errada porque a venda raramente ocorre — cita o Exit Planning Institute: só 20% a 30% dos negócios colocados no mercado são efetivamente vendidos —, e sem comprador você fica operando uma empresa desenhada para outro fim. A recomendação é adotar o checklist do comprador como checklist operacional e atacar risco nesta ordem: cancelamento alto, retenção líquida de receita, dependência do fundador, custos que não escalam, reputação e livros mensais limpos; motor de vendas, velocidade de crescimento e pricing descem na fila porque comprador conserta isso fácil. A hierarquia se apoia em levantamento de compradores (Software Equity Group: crescimento isolado deixou de pagar prêmio sem lucratividade ou retenção) e na própria venda do Smart Bear à Insight — caso em que o sócio comprador destacou a limpeza dos livros entre centenas de pequenas empresas analisadas."
+    },
+    {
+      "title_original": "The Innovator’s DiLLMa",
+      "url": "https://www.a16z.news/p/the-innovators-dillma",
+      "source": "a16z — Andreessen Horowitz",
+      "axis": "produto-descoberta",
+      "tier": "citada",
+      "synthesis_ptbr": "Alex Danco relê o Innovator’s Dilemma como tese sobre estrutura de custo, não sobre capacidade superior, e aplica a pergunta aos LLMs nos dois sentidos. Como disruptor: software sob medida gerado por LLM dispensa o \"gosto\" caro — julgamento de design, restrições, arquitetura setorial — e entra por baixo do produto tradicional. Como disruptável: LLMs tendem a superservir o cliente, abrindo espaço para modelos \"System One\" mais baratos que devolvem decisão legível por máquina em vez de texto gerado, combinados a software convencional bem construído. O ensaio é conceitual e sem números, mas confronta explicitamente os dois lados e devolve um teste de portfólio utilizável: saber se o seu produto vende julgamento acumulado ou geração de texto define de qual lado da disrupção você está."
+    },
+    {
+      "title_original": "A Voice You Can Trust?",
+      "url": "https://insight.kellogg.northwestern.edu/article/a-voice-you-can-trust",
+      "source": "Kellogg Insight",
+      "axis": "design-lideranca",
+      "tier": "citada",
+      "synthesis_ptbr": "Máquina e pessoa discordam de forma sistemática sobre voz clonada: a partir de clipes curtos de 100 figuras públicas e milhares de clones e morphs gerados, verificadores automáticos acertaram a identidade em 96% a 97% dos casos, enquanto os 1.290 ouvintes humanos julgaram pares do mesmo falante como iguais em apenas 71% das vezes e pares de falantes diferentes como diferentes em 74%. No recorte decisivo — pares autêntico-versus-clone que a máquina classificou como o mesmo falante — os humanos concordaram em só 59%, e no novo benchmark VIPBench os melhores entre onze modelos de fala de ponta capturam cerca de 61% do padrão do julgamento humano. A consequência de design é que detecção automática e percepção de autenticidade são métricas distintas: produto que promete \"verificação de voz\" resolve um problema diferente do que o usuário sente, e a lacuna é o espaço onde a fraude por voz opera."
+    },
+    {
+      "title_original": "The Digital Divide Has Moved Beyond Access",
+      "url": "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access",
+      "source": "Knowledge at Wharton",
+      "axis": "design-lideranca",
+      "tier": "citada",
+      "synthesis_ptbr": "Pesquisa de Prasanna Tambe (Wharton) com coautores da Microsoft e da Harvard Business School, publicada na Nature Communications, mede uso efetivo de software em 40 milhões de dispositivos Windows e mais de 28 mil CEPs americanos, separando um índice de tarefas cotidianas (e-mail, texto, planilha, apresentação) de um índice de tarefas avançadas (programação, processamento de imagem). O achado é que a divisão digital migrou de acesso para uso: áreas urbanas pontuam muito acima das rurais nos dois índices, o vínculo com escolaridade é mais de duas vezes mais forte que o vínculo com renda, e a variação entre CEPs da mesma cidade é aguda — Chicago é o caso citado. Os índices estão públicos no GitHub, o que permite usá-los como linha de base de segmentação em decisão de produto e de política; a limitação declarada é a exclusão de smartphones e de outros sistemas operacionais."
+    },
+    {
+      "title_original": "50 Tough Lessons for UX",
+      "url": "https://jakobnielsenphd.substack.com/p/tough-lessons-ux",
+      "source": "Jakob Nielsen on UX",
+      "axis": "design-lideranca",
+      "tier": "citada",
+      "synthesis_ptbr": "Nielsen organiza 50 lições contra o que chama de comfortlore — a crença de que ofício, necessidade do usuário e meta de negócio se alinham naturalmente — e sustenta cada uma com dado: cerca de 5% dos adultos em países ricos têm habilidade computacional forte (OCDE), duas pessoas nomeiam a mesma coisa do mesmo jeito em menos de 20% dos casos, 96% das home pages do milhão mais acessado têm falha de acessibilidade detectável (WebAIM 2026), e detectar ganho de 5% sobre conversão de 2% exige cerca de 310 mil visitantes por variação. O eixo do argumento é que o usuário otimiza esforço, não design, e que confiança não é evidência: no estudo CUE-4, 205 de 340 problemas foram reportados por apenas um time, e só cerca de um terço das ideias testadas pela Microsoft melhorou a métrica-alvo. Sobre IA, as lições mais acionáveis são negativas — usuários fixam poucos templates de prompt e param de explorar, usuários simulados são mais concordantes que pessoas reais, bots de entrevista coletam retorno confabulado em escala e agentes falharam com usuários de 59 a 84 anos em metade dos casos no melhor cenário."
+    },
+    {
+      "title_original": "Is your board getting AI accessibility governance right?",
+      "url": "https://tetralogical.com/blog/2026/12/01/board-getting-ai-accessibility-governance-right",
+      "source": "TetraLogical",
+      "axis": "acessibilidade",
+      "tier": "citada",
+      "synthesis_ptbr": "Léonie Watson situa o risco de acessibilidade em IA na lacuna entre governança de IA e governança de acessibilidade e reduz a pauta de conselho a três perguntas verificáveis: quem é o responsável nominal, qual evidência existe e como a organização sabe que a IA está funcionando para pessoas com deficiência. O gancho regulatório é concreto: triagem de recrutamento é IA de alto risco no AI Act da UE e, a partir de dezembro de 2027, provedores de alto risco precisarão cumprir as regras de acessibilidade já existentes, enquanto as obrigações de transparência — avisar que há IA na interação — precisam ser acessíveis desde já. A prescrição operacional é um executivo responsável pelos dois domínios, acessibilidade escrita em requisito, compra e contrato, verificação independente dos relatórios de conformidade de fornecedor contra WCAG e EN 301 549, e monitoramento contínuo com teste por pessoas com deficiência — porque modelo e prompt do fornecedor mudam sem aviso interno e a exclusão resultante é silenciosa."
+    },
+    {
+      "title_original": "EAA Enforcement Updates: What’s Changed and What’s Next",
+      "url": "https://www.levelaccess.com/blog/eaa-compliance-in-2026-how-enforcement-has-evolved-and-what-to-expect-next",
+      "source": "Level Access",
+      "axis": "acessibilidade",
+      "tier": "citada",
+      "synthesis_ptbr": "A fiscalização do European Accessibility Act saiu do aviso e chegou à penalidade, de forma desigual por país. Na França, o tribunal de Caen ordenou em 4 de junho de 2026 que o Carrefour tornasse site e aplicativo plenamente acessíveis em seis meses, com multa de 500 euros por dia de atraso e 10 mil euros de indenização, enquanto o caso Auchan caiu em Lille por limiar de faturamento da lei de 2005 e está em apelação; na Chéquia, o ČOI relatou 47 inspeções de lojas online com violação em 10 e multou quatro empresas médias em 800 a 1.000 euros por falta de declaração de acessibilidade — as primeiras multas do EAA publicamente reportadas. Os tetos declarados dão a escala do risco: até 1 milhão de euros na Espanha, 900 mil ou 1% da receita na Holanda, 100 mil por violação na Alemanha, 40 mil ou 5% do faturamento na Itália. A EN 301 549 v4.1.1, publicada em 2 de setembro de 2026 incorporando WCAG 2.2 nível AA, é a norma que os reguladores passarão a citar, com serviços de comunicação de emergência entrando em escopo em junho de 2027.",
+      "latam_note": "O artigo registra que a ACM holandesa já enviou pedidos de informação a operadores fora da UE, o que coloca fornecedor brasileiro de software ou e-commerce com cliente europeu dentro do mesmo perímetro de fiscalização — e torna a EN 301 549 v4.1.1 régua contratual, não aspiração."
+    },
+    {
+      "title_original": "AudioEye’s Token-Burning Disability Tax Proposal",
+      "url": "https://adrianroselli.com/2026/12/audioeyes-token-burning-disability-tax-proposal.html",
+      "source": "Adrian Roselli",
+      "axis": "acessibilidade",
+      "tier": "citada",
+      "synthesis_ptbr": "Roselli dissecou a sessão de breakout do TPAC 2026 \"The Browser as Universal Interpreter\", conduzida pelo Chief Accessibility Officer da AudioEye e realizada sem ata designada, cujo objetivo declarado era firmar o entendimento de que o navegador é uma camada de acessibilidade viável agora que há IA no dispositivo. O documento de apoio — rascunho de 19.866 palavras, v1.13, outubro de 2026, assistido por IA — sustenta que nenhuma lei ou norma atual exige que navegadores ofereçam adaptação personalizada; o efeito prático do desenho é mover a remediação, inclusive o trabalho determinístico, para o dispositivo do usuário final a cada carregamento de página, com o custo de tokens e energia saindo de quem depende de acessibilidade. O autor declara litígio prévio com a AudioEye e o leitor deve pesar isso, mas a objeção estrutural é verificável no próprio documento: transferir remediação ao usuário dispensa o publicador de construir acessível e produz experiência irrepetível — sem memória muscular, como notou um participante no canal da sessão."
+    },
+    {
+      "title_original": "What the Unilever Creator Debate Is Missing",
+      "url": "https://vivaldigroup.com/what-the-unilever-creator-debate-is-missing",
+      "source": "Vivaldi Group",
+      "axis": "branding-tendencias",
+      "tier": "citada",
+      "synthesis_ptbr": "Erich Joachimsthaler recusa o enquadramento TV-versus-criadores no debate sobre os 500 mil criadores da Unilever e propõe outra pergunta: quais momentos da vida o produto de fato resolve e se cada momento devolve mais do que custa, modelado por espaço de demanda até lucro econômico, antes de gastar. A evidência é o caso Vaseline: a criadora Lauren Luke promoveu a vaselina como primer em 2008, corredores já a usavam antes de treinos longos, a Unilever contabilizou 3,5 milhões de posts sobre novos usos de um produto de 1870, levou dezessete anos para validar os hacks com seus cientistas, lançou dois produtos a partir deles — ambos esgotados em minutos — e remunerou os criadores originais com participação nas vendas. O contraste é Pepsi Refresh, descontinuada após perda de participação, e a campanha Liquid and Linked da Coca-Cola, cujo CMO depois admitiu que estavam escondendo o produto: conversa longe do momento de compra não vira demanda."
+    },
+    {
+      "title_original": "AI firms’ FX borrowing",
+      "url": "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing",
+      "source": "BIS — Bank for International Settlements",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "O BIS documenta expansão rápida do endividamento em moeda estrangeira por empresas de IA, com padrão dividido por tamanho: as maiores passam a emitir bônus em várias moedas, as menores se financiam sobretudo por empréstimo em dólar. O sinal de risco vem do mercado, não da narrativa — o spread de CDS subiu mais nas empresas de IA com maior participação de dívida cambial, o que os autores leem como reprecificação do risco de câmbio pelos investidores. Como o investimento planejado em IA implica emissão cambial substancial, o Bulletin 142 alerta para o efeito colateral de aprofundar alguns mercados mas elevar o custo de captação de outros emissores se a demanda dos investidores não acompanhar: é o canal pelo qual o capex de IA chega ao custo de capital de quem não faz IA."
+    },
+    {
+      "title_original": "Foreign demand for stablecoins and the US dollar",
+      "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
+      "source": "BIS — Bank for International Settlements",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "Entre dois terços e três quartos das stablecoins de dólar são mantidas fora dos Estados Unidos, concentradas em economias emergentes e em desenvolvimento, segundo o Bulletin 141 do BIS. O crescimento dessas moedas reduz o rendimento das T-bills e tende a fortalecer o dólar, com efeito que se dissipa em poucas semanas — comportamento equivalente ao de entrada de capital estrangeiro sobre preços de ativos americanos. O outro lado do mesmo fluxo é deslocamento para fora da moeda local nos países emergentes: dolarização por infraestrutura de pagamento, decidida por conveniência de produto antes de ser decidida por política monetária.",
+      "latam_note": "O BIS coloca as economias emergentes como principal locus da demanda por stablecoin de dólar e nomeia a saída da moeda local como consequência direta — o canal concreto de pressão sobre tesouraria e precificação de quem fatura em real."
+    },
+    {
+      "title_original": "How Prices Change with User Sophistication in AI",
+      "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai",
+      "source": "Tomasz Tunguz",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "O preço de inferência cai 5 a 10 vezes por ano — a Epoch AI mede 47% por trimestre, 12,7 vezes por ano, a capacidade constante —, mas software agêntico consome cerca de 1.000 vezes mais tokens que pergunta-e-resposta, e a margem bruta média de produto de IA fica em torno de 45%. Os casos nomeados mostram a mecânica: a margem da Replit caiu de 36% para -14% após adoção de agentes, a da Harvey foi de +50% a -50% com salto de 20 vezes no consumo de tokens antes de voltar ao positivo em setembro, e agentes de código subsidiam planos individuais no limite em 20 a 25 vezes. As quatro saídas são absorver a perda, cobrar do comprador por uso, esforço ou resultado, limitar a cota ou montar um harness — e a última tem medida: a UC Berkeley registrou corte de 71% no custo de entrega sem diferença estatisticamente significativa de qualidade, o que faz da engenharia de roteamento e cache uma decisão de margem, não de infraestrutura."
+    },
+    {
+      "title_original": "The Frontier Is Now Priced. Next Comes The Hard Part.",
+      "url": "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies",
+      "source": "Crunchbase News",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "Com a Anthropic negociando na Nasdaq desde 19 de novembro, Alexander Kardos-Nyheim — fundador da Safe Sign Technologies, adquirida pela Thomson Reuters, onde hoje colidera pesquisa de IA — argumenta que o mercado já precificou capacidade e que o ganho econômico depende de confiabilidade: o valor fica preso onde a resposta errada não pode ser verificada barato. Os números citados sustentam o descolamento: OpenAI e Anthropic captaram US$ 217 bilhões no primeiro semestre de 2026, 43% de todo o funding global de startups; dois terços dos cem maiores escritórios de advocacia do Reino Unido usam IA, mas só 8% relatam retorno comercial relevante (PwC); o Project NANDA do MIT achou 95% das organizações sem retorno mensurável sobre US$ 30 a 40 bilhões em gasto com IA generativa; e pesquisa com quase 9 mil executivos encontrou 78% de adoção com apenas 0,2% de ganho no crescimento da produtividade do trabalho. A assimetria de capital é a parte acionável: verificação, interpretabilidade, aprendizado pós-lançamento e modelos de mundo somaram US$ 1,42 bilhão em quatro rodadas, contra US$ 34 bilhões anuais em IA para código (Menlo Ventures)."
+    },
+    {
+      "title_original": "New Tech Can Disrupt. It Can Also Offer a Career Lifeline.",
+      "url": "https://insight.kellogg.northwestern.edu/article/new-tech-can-disrupt-it-can-also-offer-a-career-lifeline",
+      "source": "Kellogg Insight",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "Autor, Chin, Salomons e Seegmiller (Annual Review of Economics, 2026) cruzam censos americanos de 1940 e 1950 com a American Community Survey de 2011 a 2023, casando descrições de ocupação — inclusive respostas abertas — com títulos recém-incluídos no índice ocupacional do Census Bureau. Tecnologia nova cria trabalho novo em volume relevante: 7% dos trabalhadores em 1950 ocupavam funções inexistentes antes de 1930 e, entre 2011 e 2023, 18% ocupavam funções inexistentes antes de 1970, com prêmio salarial de 9% para papéis surgidos depois de 2000, 4% para os de 1980 a 2000 e quase nada para os dos anos 1970 — o prêmio encolhe conforme a expertise se difunde. O acesso é desigual e isso é o ponto para planejamento de equipe: menores de 30 anos entram mais no trabalho novo que qualquer outra faixa, e quem tem pós-graduação tem 2,9 pontos percentuais mais chance que quem só concluiu o ensino médio; os autores não quantificam o efeito líquido sobre emprego."
+    },
+    {
+      "title_original": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille",
+      "source": "Product Talk — Teresa Torres",
+      "axis": "produto-descoberta",
+      "tier": "solida",
+      "synthesis_ptbr": "Teresa Torres e Petra Wille relatam o que observaram na temporada de planejamento anual com seus clientes: o horizonte caiu de cerca de 18 meses para cerca de 6, lideranças são pressionadas a \"pintar IA\" no roadmap e a cobrar mais entrega porque engenharia ficou mais rápida, e muitas organizações empilham três mudanças de ritmos diferentes ao mesmo tempo — adotar o modelo operacional de produto, construir produtos de IA e usar IA no dia a dia. A prescrição é separar o que fica estável do que fica flexível: visão estável, estratégia flexível, e clareza explícita sobre quanto o time consegue absorver, já que os benchmarks antigos de vazão deixaram de valer. Duas consequências práticas: revisar KPIs herdados em vez de aceitá-los, porque até definições operacionais mudaram — o que conta como bug, por exemplo —, e tratar \"vamos descobrir a estratégia no caminho\" como posição honesta quando ninguém tem a resposta, em vez de prometer eficiência que ninguém mediu."
+    },
+    {
+      "title_original": "Human or AI? Partner identity and social-relational differences in collaboration",
+      "url": "https://arxiv.org/abs/2612.08725v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "design-lideranca",
+      "tier": "solida",
+      "synthesis_ptbr": "Experimento entre sujeitos com N=241 na NASA Moon Survival Task variou apenas se o parceiro conversacional era declarado como IA ou apresentado como humano: a única diferença significativa foi menos manutenção relacional na condição IA, enquanto desempenho objetivo, experiência subjetiva de colaboração, confiança, proximidade percebida e competência percebida tiveram suporte bayesiano substancial para efeito nulo. Em termos de decisão, revelar que o parceiro é IA custa pouco em resultado e em avaliação e cobra sobretudo o investimento social que as pessoas fazem na relação — argumento empírico contra a tese de que transparência degrada a colaboração. A análise exploratória indica que o efeito sobre o lado social varia com orientação em relação à IA, amabilidade e atenção autorrelatada, o que sugere calibrar como se divulga por perfil de usuário, não suprimir a divulgação."
+    },
+    {
+      "title_original": "The clarity crisis in financial services",
+      "url": "https://www.siegelgale.com/the-clarity-crisis-in-financial-services",
+      "source": "Siegel+Gale",
+      "axis": "branding-tendencias",
+      "tier": "solida",
+      "synthesis_ptbr": "A pesquisa proprietária World’s Simplest Brands da Siegel+Gale associa simplicidade a resultado mensurável em serviços financeiros B2B: marcas mais simples são 32% mais confiáveis para \"fazer a coisa certa\" e 42% mais desejáveis para fazer negócio. O argumento operacional é que complexidade — campo de formulário extra, jargão, escolha pouco clara — entrega ao cliente motivos para desistir, e o material cita que uma em cada cinco pessoas abandona uma solicitação financeira por pedir informação demais. A ponte com acessibilidade é direta: reduzir carga cognitiva em alerta de fraude, confirmação de transferência e explicação de tarifa é a mesma agenda de clareza que sustenta confiança e conversão, o que dá ao time de marca um argumento de receita para pautas normalmente tratadas como conformidade."
+    }
+  ],
+  "convergences_ptbr": "O fio mais forte da semana é a medição virando o objeto em disputa, não a capacidade. Os dois benchmarks do BAIR partem da mesma premissa — o gargalo é verificar progresso de forma confiável — e a implementam por caminhos opostos: o FrontierCS 2 apaga a contribuição de um paper e exige que o agente supere o código dos próprios autores; o FantasticML pontua pela fração do gap até o limite atingível e se desenha explicitamente contra reward hacking. A sistematização de benchmarks de segurança mostra o custo de não ter esse rigor (até 30% de variação na taxa de sucesso de ataque por limite de geração não padronizado, até 70% de excesso de recusa escondido ao omitir recusa falsa), e a avaliação de agentes de uso de computador com usuários cegos mostra o que a métrica de sucesso ponta a ponta apaga: 52,5% de comandos concluídos no melhor agente, com falha concentrada em ancoragem, restrição e encerramento. Quatro peças independentes convergem para a mesma conclusão operacional — número de benchmark só é argumento depois de auditado.\n\nO ciclo capital → ferramenta → prática → métrica aparece fechado nesta rodada, com cada elo vindo de uma fonte diferente. No capital, o BIS registra empresas de IA expandindo dívida em moeda estrangeira e o CDS subindo mais justamente em quem tem maior parcela cambial, enquanto a análise sobre a fronteira precificada mostra US$ 217 bilhões captados por dois laboratórios em um semestre contra 95% de organizações sem retorno mensurável. Na ferramenta, Tunguz mede a física da conta: inferência 5 a 10 vezes mais barata por ano, agentes consumindo cerca de 1.000 vezes mais tokens, margem média em 45%, Replit indo de 36% para -14%. Na prática, a fábrica de software da Artemis mostra o que isso permite quando a conta fecha — 72 mil pull requests em 13 semanas com menos de 25 engenheiros — e, na métrica, Torres e Wille registram o efeito colateral do lado de quem planeja: horizonte caindo de 18 para 6 meses e KPIs herdados que já não descrevem o trabalho. Nenhum dos quatro elos é compreensível sem os outros três.\n\nO nódulo que liga acessibilidade, design e IA aplicada é a agência de quem está na ponta. O estudo com usuários de leitor de tela, o experimento N=241 sobre identidade do parceiro (que perde manutenção relacional, não desempenho, quando a IA se declara), a divergência entre 96% a 97% de acerto das máquinas e 59% de concordância humana em pares autêntico-versus-clone de voz, e a pauta de conselho proposta pela TetraLogical tratam da mesma pergunta por ângulos distintos: quem decide, quem verifica e quem paga a conta quando o sistema erra. A resposta institucional está se formando por fora do produto — multa de 500 euros por dia contra o Carrefour, primeiras multas do EAA na Chéquia, EN 301 549 v4.1.1 incorporando WCAG 2.2 AA — e é isso que converte a proposta de mover remediação para o navegador do usuário, criticada por Roselli, em disputa sobre alocação de custo em vez de debate técnico. A divisão digital medida em 40 milhões de dispositivos reforça o mesmo ponto por outro lado: o que separa as pessoas hoje é uso, não acesso.\n\nPor fim, a lente latino-americana reaparece como escolha de função-objetivo. O experimento da RappiCard no México mostra, com 181.488 contas e atribuição aleatória real, que otimizar inadimplência e otimizar lucro produzem populações de crédito diferentes — 69,4% contra 61,0% de aprovação, 17% contra 28% de atraso grave em um ano — e que o desenho mais inclusivo não custou resultado. O Bulletin 141 do BIS descreve o outro lado do mesmo mecanismo em escala macro: entre dois terços e três quartos das stablecoins de dólar estão fora dos Estados Unidos, concentradas em economias emergentes, e o fluxo que suaviza o rendimento da T-bill americana significa saída da moeda local do outro lado. Nos dois casos a decisão técnica — qual alvo o modelo otimiza, qual trilho de pagamento é mais conveniente — é a decisão distributiva, e ela chega à região antes de chegar ao debate público.",
+  "tensions": [
+    {
+      "title_ptbr": "Capacidade de agente já entrega valor econômico, ou a confiabilidade ainda é o teto?",
+      "side_a": "Os dois benchmarks do BAIR mostram capacidade medida e em alta: no FrontierCS 2, Claude Opus 5.5 passa 28 de 48 tarefas de P&D em que precisa superar o código dos autores originais em todas as métricas, e no FantasticML ao menos um agente de fronteira supera o estado da arte humano em quase toda tarefa das 48 propostas.",
+      "side_b": "A análise da fronteira precificada reúne o descolamento entre capacidade e ganho: 95% das organizações sem retorno mensurável sobre US$ 30 a 40 bilhões (Project NANDA, MIT), 8% dos cem maiores escritórios britânicos com retorno comercial relevante e 0,2% de ganho no crescimento da produtividade do trabalho em 78% de adoção; e a avaliação com usuários cegos mostra o melhor agente de uso de computador concluindo 52,5% de comandos reais, com 68,3% dos passos nas tentativas parciais.",
+      "refs": [
+        "https://bair.berkeley.edu/blog/2026/12/03/fcs2",
+        "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
+        "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies",
+        "https://arxiv.org/abs/2612.07780v1"
+      ]
+    },
+    {
+      "title_ptbr": "Acessibilidade na era da IA: camada no navegador do usuário ou obrigação do publicador?",
+      "side_a": "A sessão de breakout do TPAC 2026 conduzida pela AudioEye propõe o navegador como camada de acessibilidade viável agora que há IA no dispositivo, apoiada em rascunho que afirma não existir lei ou norma exigindo adaptação personalizada do navegador; na mesma direção, Nielsen lista Generative UI e agentes de IA entre os futuros recursos de acessibilidade.",
+      "side_b": "Roselli mostra que o desenho transfere a remediação — inclusive o trabalho determinístico — e o custo de tokens e energia para o usuário final a cada carregamento, além de dispensar o publicador de construir acessível; a TetraLogical mantém a responsabilidade no conselho, com verificação independente de relatório de conformidade de fornecedor contra WCAG e EN 301 549 porque modelo e prompt mudam sem aviso; e a fiscalização do EAA já pune o publicador, com ordem judicial e multa diária de 500 euros contra o Carrefour e as primeiras multas na Chéquia.",
+      "refs": [
+        "https://adrianroselli.com/2026/12/audioeyes-token-burning-disability-tax-proposal.html",
+        "https://jakobnielsenphd.substack.com/p/tough-lessons-ux",
+        "https://tetralogical.com/blog/2026/12/01/board-getting-ai-accessibility-governance-right",
+        "https://www.levelaccess.com/blog/eaa-compliance-in-2026-how-enforcement-has-evolved-and-what-to-expect-next"
+      ]
+    }
+  ],
+  "feedback_processed": [],
+  "fetch_report": {
+    "failed_sources": [
+      {
+        "id": "w3c-wai-news",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "branding-strategy-insider",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "lavca",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}

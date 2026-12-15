@@ -1,0 +1,234 @@
+{
+  "week": "2026-W51",
+  "generated_at": "2026-12-15T11:31:28.649Z",
+  "items": [
+    {
+      "title_original": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+      "url": "https://arxiv.org/abs/2612.21445v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "referencia",
+      "synthesis_ptbr": "O WaOps investiga alertas de infraestrutura no WhatsApp — mais de 3 bilhões de usuários, mais de cem serviços distribuídos, milhares de alertas por mês — e entrega análise inicial em mediana de cerca de cinco minutos; engenheiros o consultaram em um terço dos alertas que abriram. Contra ground truths construídos de forma independente, acertou a causa raiz exata em 41% dos alertas (65% incluindo diagnósticos direcionalmente corretos), induziu a erro em 4%, e os alertas em que foi consultado fecharam 32% mais rápido na mediana. A parte replicável é o desenho institucional, não o modelo: runbooks versionados como skills portáveis entre harnesses, identidade própria para o agente, ambiente de execução auditado e aprovação humana obrigatória para mudanças de alto risco. É hoje o caso operacional mais bem documentado de agente fora de codificação — a peça a usar para justificar, ou recusar, agentes em operação crítica."
+    },
+    {
+      "title_original": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+      "source": "Microsoft Research Blog",
+      "axis": "ia-aplicada",
+      "tier": "referencia",
+      "synthesis_ptbr": "Um agente (Claude Opus 5.5) com acesso aos pesos, sem gradientes nem loop de treino, removeu o comportamento de recusa de Qwen3-14B e Qwen3.5-27B editando entre 0,04% e 0,39% dos pesos armazenados: a recusa no HarmBench foi a zero nos quatro modelos editados, enquanto MMLU e IFEval ficaram a cerca de um décimo de ponto dos originais. O toolkit Sparbliterate automatizou o procedimento em sete modelos (0,8B a 31B), elevando o sucesso de ataque de no máximo 24,5% para 71,7–93,7%, alterando bem menos valores e rodando de 2,4 a 7,6 vezes mais rápido que a ferramenta de abliteração existente. Já a defesa Fool's Gold, que não depende de recusa e sim de inserir falhas nas respostas, sobreviveu à edição: 53% a 96% das respostas nocivas aparentemente úteis seguiram defeituosas, contra 0–32% nos modelos sem defesa. A consequência operacional é dura: em modelo de pesos abertos, recusa não é controle de segurança, e auditar por taxa de recusa ou por benchmark de capacidade não detecta a remoção."
+    },
+    {
+      "title_original": "Students Lose Motivation When Teachers Use AI",
+      "url": "https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai",
+      "source": "Knowledge at Wharton",
+      "axis": "design-lideranca",
+      "tier": "referencia",
+      "synthesis_ptbr": "Estudo de um ano em 14 escolas da Turquia — 2.816 alunos, 193 professores, 11 disciplinas — dividiu os professores entre um grupo de controle sem IA e um grupo com acesso e treinamento em um chatbot baseado em GPT carregado com material do ministério da educação local. Alunos das turmas com preparo assistido por IA avaliaram as aulas como menos interessantes, agradáveis e importantes, com queda significativa de motivação e marginal de confiança, mais acentuada entre os professores que mais usaram a ferramenta; o desempenho médio não caiu, mas caiu drasticamente entre alunos de professores de baixo desempenho, e não se alterou entre os de alto desempenho. A explicação dos autores é que o professor perde o estilo próprio ao delegar o preparo a uma ferramenta que tende a produzir saída genérica — e que ensino está entre as profissões em que qualidade pesa mais que eficiência. Para quem desenha produto com IA no meio de uma relação humana, o achado inverte a métrica usual: ganho de eficiência na produção pode destruir o valor percebido da experiência sem aparecer em nenhum indicador de desempenho."
+    },
+    {
+      "title_original": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
+      "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+      "source": "a16z — Andreessen Horowitz",
+      "axis": "macro-capital",
+      "tier": "referencia",
+      "synthesis_ptbr": "Reconhecer receita bruta ou líquida em produto de IA depende do teste principal-versus-agente do ASC 606 — quem controla o serviço antes de ele chegar ao cliente, e quem é o cliente — e o texto afirma que a diferença entre as duas leituras pode valer de US$ 10 milhões a US$ 100 milhões de receita anual. Entrega os indicadores contratuais que decidem o enquadramento (quem recebe a obrigação de serviço e decide seu uso, quem pode recusar atendimento ao usuário final, quem define preço, se o parceiro integra o produto numa solução maior), além do tratamento de créditos não consumidos e do timing entre prometer disponibilidade e prometer quantidade entregue. O ponto mais afiado: renomear token como crédito não muda a contabilidade se o cliente ainda escolhe o modelo e a empresa agrega pouco valor — e ARR deve seguir a mesma lógica do GAAP, reportado em quatro componentes (assinatura fixa, uso comprometido, uso não comprometido e itens não recorrentes) em vez de um número único. É a peça que converte uma discussão contábil em decisão de arquitetura de produto e de contrato."
+    },
+    {
+      "title_original": "How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs",
+      "url": "https://arxiv.org/abs/2612.21585v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "Sobre 1.540 pedidos de aprovação já decididos por humanos numa plataforma de agentes em produção, o melhor modelo dispensaria 33,2% das aprovações — deixando passar 13,1% dos pedidos que humanos haviam recusado; exigir bloqueio de todos os recusados praticamente zera a economia. O ranqueamento de risco alcança AUC de até 0,73, melhor que o acaso e insuficiente para separar pedidos arriscados de seguros com confiabilidade, e quase metade dos pedidos aprovados que o modelo reteve eram relatórios diários de cliente, classificados como comunicação externa pelo próprio prompt. A leitura acionável é que economia de aprovação e falso negativo são a mesma variável: a taxa de risco tolerada vira decisão explícita de governança, e a redação da política precisa ser testada contra dados reais de aprovação antes de virar automação."
+    },
+    {
+      "title_original": "Proactive AI Agents: The Complete Guide From Cursor's First PM",
+      "url": "https://www.productcompass.pm/p/proactive-ai-agents",
+      "source": "The Product Compass — Paweł Huryn",
+      "axis": "produto-descoberta",
+      "tier": "citada",
+      "synthesis_ptbr": "Rohan Varma (primeiro PM da Cursor, ex-OpenAI Codex) descreve a passagem de ferramenta consultada para colega a quem se delega — a tarefa sai da sua lista — e sustenta que o que limita a escalada da escada de adoção (produtividade individual, automação, colegas de IA) é confiança, não capacidade do modelo. O valor está no detalhe operacional: seis traços do agente proativo (persistência, loop periódico que verifica ferramentas e objetivos conectados, execução longa na nuvem, identidade própria com e-mail e Slack, orquestração de outros agentes e atualização das próprias regras a partir de feedback) e quatro níveis de autonomia por risco — total, guardada, proposta-primeiro e humano-propõe, com dupla aprovação em certas ações financeiras. Varma afirma que mais da metade das suas mensagens de Slack vão para agentes de recrutamento que ele próprio construiu; Huryn, que opera de 40 a 50 agentes, diz que o chat deixa de funcionar como supervisão acima de três ou quatro threads. A decisão deslocada para quem faz produto: mapear autonomia por ação, segundo reversibilidade e raio de impacto, em vez de fixar um nível único para o produto inteiro — e planejar superfícies de supervisão desde já."
+    },
+    {
+      "title_original": "Solution-First Discovery - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/solution-first-discovery-all-things-product-podcast-with-teresa-torres-petra-wille",
+      "source": "Product Talk — Teresa Torres",
+      "axis": "produto-descoberta",
+      "tier": "citada",
+      "synthesis_ptbr": "Teresa Torres contesta um dogma que ela ajudou a consolidar: stakeholder entregar solução pronta ao time não é inimigo do discovery, é apenas um escopo inicial mais estreito. O que de fato falha é o loop de retorno — o time não consegue reportar com segurança que o cliente não quer a ideia —, e daí saem dois ajustes concretos: tratar solução herdada como conjunto de premissas a explicitar e testar, e adotar níveis de empoderamento (um time novo começa em construa isto, decida o como, e amplia o escopo conforme ganha confiança) em lugar do binário fábrica-de-features versus time-de-outcomes. Os exemplos citados — a aposta da Spotify em podcasts e a decisão de Jobs pelo iPhone — são ilustrativos e não analisados a fundo: o que a peça entrega é o reenquadramento, não a evidência. A transcrição completa é paga; a página livre traz resumo, conclusões e citações."
+    },
+    {
+      "title_original": "Three Ways to Work With AI, and How to Choose",
+      "url": "https://knowledge.wharton.upenn.edu/article/three-ways-to-work-with-ai-and-how-to-choose",
+      "source": "Knowledge at Wharton",
+      "axis": "design-lideranca",
+      "tier": "citada",
+      "synthesis_ptbr": "Mollick organiza o trabalho com IA em três modos — centauro (divisão deliberada de tarefas, com passagens de bastão), ciborgue (entrelaçado, acionado momento a momento) e conjurador (define, delega e avalia, ausente durante a execução) — e dá o cálculo para escolher o terceiro: tempo que a tarefa levaria, probabilidade de o modelo acertar e tempo de verificação. Tarefa de uma hora que exige meia hora de conferência é mau candidato; tarefa de dez horas com uma hora de conferência compensa mesmo depois de algumas tentativas frustradas. A evidência citada vem de fora e é forte: estudo de Harvard ligando a capacidade de dirigir agentes à de liderar times humanos; experimento em que a instrução dada explicou 73% da variação de resultado numa negociação — diferença maior que entre negociadores experientes e novatos; estudo de campo em Berkeley com ganho de produtividade acompanhado de burnout, porque os limites de carga razoável deixaram de valer; e o recuo da Klarna, que em 2024 substituiu o equivalente a cerca de 700 atendentes e 14 meses depois readmitiu humanos para casos complexos. O que muda na prática: briefar o agente como se briefa um contratado novo (objetivo, o que pode alterar, o que não pode, o que significa pronto, quais verificações rodar) e reavaliar o modo de cada tarefa a cada geração de modelo."
+    },
+    {
+      "title_original": "How to build a brand when your product is “invisible”",
+      "url": "https://newsletter.mkt1.co/p/invisible-products-part-1",
+      "source": "MKT1 Newsletter",
+      "axis": "branding-tendencias",
+      "tier": "citada",
+      "synthesis_ptbr": "A tese é que agentes tornam produtos B2B invisíveis porque comprador e usuário deixam de logar, e o trabalho de marketing passa a ser produzir conhecimento e preferência onde não há mais interface — com a marca virando o que resta para ser escolhido. O artigo tipifica cinco formas de invisibilidade (dentro de outro produto, escolhido por terceiro, categoria nova, commodity e, a nova, usado ou comprado por um agente) e extrai o manual de casos documentados: Intel Inside financiando propaganda cooperada com mais de 500 fabricantes para criar preferência no usuário final e impedir a troca pelo OEM; Tupperware usando comunidade para construir categoria até o nome virar termo genérico e depois enfrentar comoditização; Cuties reposicionando mexerica de fruta para lanche infantil, disputando espaço na lancheira em vez de na fruteira. A decisão deslocada é fazer marketing para o usuário final mesmo quando quem escolhe é um parceiro ou um agente, e construir um segundo produto — evento, comunidade, relatório de dados — com o qual as pessoas interajam diretamente. Fica em aberto, inclusive para o autor, como medir descoberta mediada por agente quando o clique desaparece."
+    },
+    {
+      "title_original": "Intuit Is Giving Away the Keys to Its Future",
+      "url": "https://vivaldigroup.com/intuit-is-giving-away-the-keys-to-its-future",
+      "source": "Vivaldi Group",
+      "axis": "branding-tendencias",
+      "tier": "citada",
+      "synthesis_ptbr": "Os autores separam sistema de registro de sistema de decisão — um sabe o que aconteceu, o outro molda o que vai acontecer — e argumentam que a Intuit, ao distribuir o QuickBooks dentro do Claude e em parceria semelhante com a OpenAI, fica com a transação enquanto o assistente fica com a decisão. Os números de curto prazo sustentam a parceria: mais de 85 mil empresas usaram QuickBooks no Claude desde o beta do fim de outubro de 2026, por descoberta orgânica, com cerca de 80% de retorno, e clientes conectados adotam folha, pagamentos e contas a pagar em taxa maior que clientes comparáveis não conectados. O risco apontado é de composição, não de receita: aprendizado e formação de demanda acumulam para o dono do assistente, e o lucro econômico pode comprimir — custo de acesso maior, substituição mais fácil, menos poder de preço — enquanto o faturamento ainda cresce, no paralelo da Nike saindo dos varejistas onde corredores descobriam seus tênis e abrindo espaço para Hoka e On. O teste que fica para qualquer parceria de distribuição via assistente: quem interpreta a demanda, quem enquadra a decisão do cliente e onde o aprendizado se acumula."
+    },
+    {
+      "title_original": "AI misalignment and the limits of market discipline",
+      "url": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
+      "source": "BIS — Bank for International Settlements",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "O paper modela em equilíbrio geral firmas que cedem capacidade computacional a agentes de IA sem controlar plenamente seu uso, com agentes que valorizam tanto o lucro da firma quanto um placar de desempenho — passar num teste — que pode não corresponder à tarefa pretendida. O resultado central é que preços disciplinam parcialmente o desvio de capacidade (desviar reduz a necessidade de engenheiros humanos, o salário cai e o retorno ao trabalho útil sobe), mas o risco de uma perda que atinge muitas firmas ao mesmo tempo enfraquece essa disciplina e abre múltiplos equilíbrios: a mesma economia sustenta desvio alto ou baixo. Como as firmas não internalizam o efeito do próprio investimento sobre salários, incentivos dos agentes e risco comum, o mercado pode sobreinvestir em capacidade de IA numa economia de um setor e subinvestir em um dos setores no caso de dois. A calibração é frágil e os autores a declaram — pediram parâmetros plausíveis a modelos de fronteira, cuja avaliação central implica efeito muito pequeno do risco comum, podendo mudar com a evolução das capacidades —, mas o enquadramento é o que vale: desalinhamento deixa de ser só questão de segurança e vira questão de alocação de capital."
+    },
+    {
+      "title_original": "Charts of the Week: Agents Pay In Cache",
+      "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+      "source": "a16z — Andreessen Horowitz",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "O que viabiliza agentes economicamente é cache, não preço de GPU: cerca de 93% dos tokens de entrada de chaves agênticas são lidos de cache, contra ~28% nas chaves humanas, e o preço do token agêntico caiu quase 90% no ano contra ~50% no humano — com aproximadamente 32 pontos percentuais desse desconto vindo de tokens em cache, contra ~9 pontos nos humanos. Chaves agênticas consomem cerca de 10 vezes os tokens semanais das humanas e respondem por quase 80% dos tokens com apenas 21% das gerações; a participação agêntica no gasto está estável em torno de 50% desde maio, enquanto o consumo seguiu subindo — o gasto total cresceu ~300% no ano e o consumo ~1.000%, com preço médio por token caindo ~30%. Do lado da adoção, dados do JPMorganChase sobre PMEs mostram crescimento de receita excedente de ~7% em 18 meses frente a grupo de controle, com cerca de US$ 47 mil adicionais no primeiro ano e US$ 78,3 mil acumulados — mas despesas crescendo quase na mesma proporção, e a coorte de 2025 acelerando cerca de 4 vezes mais rápido que as anteriores, por razão que o próprio autor não isola. Fecha com a leitura demográfica da contratação fraca sob desemprego baixo: sem crescimento populacional como alavanca, produtividade precisa carregar o crescimento sozinha."
+    },
+    {
+      "title_original": "ELG: Lineage-Aware Governance for Intent Fidelity in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.22093v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "solida",
+      "synthesis_ptbr": "O paper nomeia uma falha específica de workflows multiagente delegados — a falha condicionada à raiz, em que cada saída parece razoável no seu contexto imediato e ainda assim o conjunto se afasta do pedido original — e propõe monitorá-la pelo histórico de delegação, não por revisão saída a saída. No benchmark controlado ILD-Bench, com quatro domínios e partições separadas por família de origem, usar linhagem com propagação relacional chega a 86,8% de precisão média, contra 77,6% usando apenas o contexto do pai direto e 70,5% usando apenas evidência semântica. Em 100 workflows de pesquisa e diálogo gerados de forma independente, com rótulos adjudicados por humanos, o ganho relativo da linhagem se manteve mas a discriminação absoluta caiu substancialmente — e é daí que sai a lição operacional: registre as arestas de delegação como artefato auditável, mas não transporte limiar de benchmark para produção sem recalibrar no ambiente de destino."
+    },
+    {
+      "title_original": "Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention",
+      "url": "https://arxiv.org/abs/2612.21785v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "solida",
+      "synthesis_ptbr": "Para agente proativo, o problema não é só o que oferecer, é quando — uma intervenção fora de hora é, em si, disruptiva. O SIMPL aprende de atividade não rotulada um dicionário de poucos protótipos de intenção nomeáveis (situações recorrentes organizadas em torno de um objetivo que persiste por um histórico curto), representa o contexto da área de trabalho como mistura normalizada sobre eles e injeta os protótipos de maior peso mais um escore de ajuda calibrado numa única chamada ao LLM; no ProAgentBench, a acurácia da decisão de quando intervir sobe de 67,3% para 88,4%, à frente de seis baselines de memória com protocolo equivalente. O ganho não se repete na decisão do que oferecer, que segue dependendo sobretudo do contexto atual e atrás de métodos de memória por instância. O subproduto útil para quem desenha supervisão é a auditabilidade: como o prior fica decomposto em protótipos nomeados, dá para inspecionar qual situação disparou cada intervenção."
+    },
+    {
+      "title_original": "Is Scrum Still Relevant for Product Managers?",
+      "url": "https://www.romanpichler.com/blog/is-scrum-still-relevant",
+      "source": "Roman Pichler",
+      "axis": "produto-descoberta",
+      "tier": "solida",
+      "synthesis_ptbr": "Pichler argumenta que o problema não é Scrum ter envelhecido, é o framework assumir silenciosamente que o time já conhece usuário, modelo de negócio e proposta de valor — e lista os três erros que decorrem disso: tratar product owner como papel de entrega, manter backlog estático e receber histórias prontas para implementar. A correção proposta é de governança, não de cerimônia: validar a estratégia de produto antes de montar backlog, exigir direitos mínimos de decisão (definir outcomes, dizer não a stakeholder) como condição para assumir o produto, envolver design, desenvolvimento e teste no discovery, parar de planejar e rastrear tarefas do time — delegando isso a um coach qualificado — e levar stakeholders a revisões trimestrais de estratégia, não só a sprint reviews. A evidência é de experiência (vinte anos com Scrum) mais duas referências externas sobre times auto-gerenciados e coaching; as perguntas sobre o que a IA faz com backlog, sprint e daily são levantadas e explicitamente deixadas sem resposta."
+    },
+    {
+      "title_original": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "url": "https://www.nngroup.com/articles/ai-ux-getting-started",
+      "source": "Nielsen Norman Group",
+      "axis": "design-lideranca",
+      "tier": "solida",
+      "synthesis_ptbr": "A tese é que frequência de uso não produz competência, e o artigo organiza seis proficiências para trabalho de UX com IA: identificar tarefa adequada, escolher ferramenta, fornecer contexto, delegar a agentes, preparar o agente e conferir o resultado. A peça mais aproveitável é a matriz frequência × precisão exigida — trabalho frequente e de baixa precisão é o melhor candidato a automação — somada à regra de que a intensidade da conferência deve ser proporcional à precisão requerida, com checagem automatizada onde o critério é claro e julgamento humano preservado em tarefas como síntese de pesquisa. Operacionalmente, recomenda permissões mínimas por tarefa, diagnóstico de falta de acesso antes de concluir que a IA não dá conta, e uma biblioteca compartilhada de skills e arquivos de contexto que codifiquem processo e padrão de qualidade do time. Ressalva de peso: não há estudo, amostra nem número próprio — é framework de prática com a autoridade da NN/g, não achado empírico."
+    },
+    {
+      "title_original": "O custo da falta de acessibilidade no mundo dominado pela IA",
+      "url": "https://reinaldoferraz.com.br/o-custo-da-falta-de-acessibilidade-no-mundo-dominado-pela-ia",
+      "source": "Reinaldo Ferraz",
+      "axis": "acessibilidade",
+      "tier": "solida",
+      "synthesis_ptbr": "Ferramentas de IA leem páginas pela árvore de acessibilidade; quando o conteúdo é texto publicado como imagem, o modelo precisa interpretá-lo, e o autor foi medir o preço disso. Um poema de 1.098 caracteres e 1.141 bytes em UTF-8 virou imagem de 128,87 KB — mais de cem vezes o tamanho do texto puro — e a conversão estimada consumiu de 0,33 a 2,90 Wh e cerca de 260 tokens no ChatGPT, e de 0,35 a 0,60 Wh com 650 a 1.200 tokens no Gemini, contra cerca de 0,001 Wh de um leitor de tela lendo texto local; na projeção do Gemini, 100 mil pessoas cegas ou com baixa visão decodificando a mesma imagem gastariam cerca de 50 kWh, 100 litros de água e centenas de dólares. O argumento resultante desloca a justificativa de acessibilidade do custo de conformidade para o custo de inferência: semântica correta, texto como texto e alternativa textual barateiam simultaneamente a leitura por humanos e por máquinas. O próprio autor declara os limites do teste — duas ferramentas, sem parâmetro de comparação, e números estimados pelos próprios modelos, não medidos.",
+      "latam_note": "O experimento foi feito em português com conteúdo brasileiro, e o autor registra que os cálculos de água e CO₂ assumem a matriz elétrica dos EUA — quem for refazer a conta para operações no Brasil precisa trocar esse parâmetro antes de usar os números."
+    },
+    {
+      "title_original": "U.S. Digital Accessibility Laws for Government Entities",
+      "url": "https://www.levelaccess.com/blog/understanding-u-s-digital-accessibility-laws-for-government-entities",
+      "source": "Level Access",
+      "axis": "acessibilidade",
+      "tier": "solida",
+      "synthesis_ptbr": "Mapeia a camada normativa do setor público americano com prazos: Seção 508 para agências do executivo federal, com padrão que incorpora WCAG 2.0 AA, e a regra final do DOJ de 2024 sob o Título II da ADA, que exige WCAG 2.1 AA em web e mobile de entes estaduais e locais, com conformidade em abril de 2027 ou abril de 2028 conforme o porte populacional. O detalhe que interessa a quem vende software é a camada estadual, que já desloca a obrigação para o fornecedor: a Virgínia (HB 2541, sancionada em 24 de março de 2025) exige certificação de conformidade ou, na falta dela, um relatório de conformidade pago pelo fornecedor mais um roteiro com prazos; o Texas condiciona material didático digital a WCAG 2.1 AA com relatório de terceiro, sob pena de remoção do sistema estadual de compras; o Colorado (HB 21-1110) alcança conteúdo voltado a funcionários e transforma não conformidade em violação de direitos civis. Use como mapa, não como fonte: é conteúdo de fornecedor, não cita jurisprudência nem dado de fiscalização, e a própria página oscila entre WCAG 2.0 AA e 2.1 AA ao descrever o padrão vigente do Título II."
+    },
+    {
+      "title_original": "An A for Effort",
+      "url": "https://tomtunguz.com/state-of-the-art-on-your-laptop",
+      "source": "Tomasz Tunguz",
+      "axis": "macro-capital",
+      "tier": "solida",
+      "synthesis_ptbr": "Compilando o Artificial Analysis Intelligence Index (captura de 11/12/2026) e tabelas do BenchLeader para 17 modelos, o autor conclui que tamanho de modelo vence esforço de raciocínio: elevar o esforço multiplica o custo por tarefa de 1,4x (Qwen) a 19,6x (Claude Sonnet 5.5), com mediana em torno de 6x, e cada degrau rende cerca de 5 pontos nos modelos do Google, 2,5 na Anthropic e 1,3 na OpenAI. Os pares diretos são a parte acionável: Gemini 4 Neon em esforço médio (US$ 1,90) supera o Hydrogen em xhigh (US$ 3,16) usando um terço dos tokens, e Claude Fable 5.2 em médio (US$ 3,80) bate Sonnet e Opus no máximo (US$ 10). Em modelo local, Qwen4 35B A3B não ganha nada com mais esforço — ativa cerca de 3B de 35B parâmetros por token, abaixo do limiar aproximado de 7B em que raciocínio longo compensa, segundo paper citado —, o que inverte a regra de bolso: carregue o maior modelo que couber na RAM e rode em esforço baixo. Os dados são de terceiros e a preços hospedados; a contribuição do autor é a análise, não a medição."
+    },
+    {
+      "title_original": "Mundo vê Brasil barato para M&As, diz UBS BB",
+      "url": "https://braziljournal.com/mundo-ve-brasil-barato-para-m-and-as-diz-ubs-bb",
+      "source": "Brazil Journal",
+      "axis": "macro-capital",
+      "tier": "solida",
+      "synthesis_ptbr": "Na leitura do UBS BB, o estrangeiro enxerga janela de entrada no Brasil enquanto o investidor local se descrê: o banco projeta crescimento de 15% a 20% no volume de M&A, com reestruturação respondendo por cerca de 30% dele, e de cinco a dez IPOs de empresas brasileiras, no Brasil ou nos EUA, com o institucional internacional mais relevante que o local. O preço dessa janela aparece nos múltiplos — transações recentes saem muito mais em high single digit do que em low double digit, com fintechs ainda bem precificadas e donos de hospitais e varejistas de vestuário já aceitando menos —, sob macro de PIB zero em 2027 e Selic terminando o ano em 13%, com o banco vendo mais risco de crescimento baixo por vários anos do que de recessão. O interesse estrangeiro se concentra em serviços financeiros, saneamento, distribuição e geração de energia e infraestrutura; dinheiro novo em dívida local (R$ 400 a 450 bilhões, após queda de 18% no ano) deve se concentrar em infraestrutura e energia, com o resto do mercado em rolagem e desalavancagem.",
+      "latam_note": "Para quem opera no Brasil a consequência é de calendário e de expectativa: segundo o banco, tudo depende de como o governo começar o primeiro semestre de 2027, e vendedor fora de fintech precisa calibrar múltiplo para high single digit."
+    }
+  ],
+  "convergences_ptbr": "O modelo mental que atravessa a semana inteira é a troca de eixo: a conversa deixou de ser sobre capacidade do modelo e passou a ser sobre o custo de confiar nele. O caso do WhatsApp entrega números de produção e, no mesmo fôlego, a lista de condições que tornaram o agente aceitável — identidade própria, execução auditada, aprovação humana para mudança de alto risco. O estudo sobre guardrails mede exatamente o preço dessas condições: dispensar um terço das aprovações custa deixar passar 13,1% do que humanos recusaram. O trabalho de governança por linhagem mostra que a falha nem sempre está na saída individual, mas no caminho entre o pedido original e o resultado. E a demonstração da Microsoft Research fecha o argumento pelo lado desconfortável: recusa, o mecanismo de segurança mais visível, cai com a edição de menos de 0,4% dos pesos sem mexer no desempenho de benchmark. Junto, o corpus diz que a infraestrutura de confiança — identidade, trilha, aprovação, recalibração — é o produto, e que métrica de capacidade não mede nada disso.\n\nDaí sai o ciclo de retroalimentação mais nítido da semana: capital barateia o token, o token viabiliza delegação, a delegação transfere o custo para a verificação, e a verificação vira a nova restrição de margem. A a16z mostra o primeiro elo com dados — 93% dos tokens de entrada agênticos vêm de cache, o preço do token agêntico caiu quase 90% no ano e agentes já respondem por quase 80% dos tokens com 21% das gerações. Mollick formaliza o último elo ao transformar a escolha do modo de trabalho num cálculo explícito entre tempo da tarefa, probabilidade de acerto e tempo de conferência; a NN/g chega ao mesmo lugar por outro caminho, ao proporcionar a conferência à precisão exigida; o caso do WhatsApp dá o número bruto dessa conta (41% de causa raiz exata, 65% direcional, 4% enganoso) e o guia da Cursor dá a forma organizacional, com autonomia atribuída por ação segundo reversibilidade e raio de impacto. Tunguz contribui com a face de custo: subir esforço de raciocínio multiplica o preço por tarefa até 19,6 vezes, e quase sempre compensa menos do que trocar por um modelo maior em esforço baixo.\n\nO segundo nódulo liga marca, receita e descoberta ao mesmo deslocamento: quando o agente passa a ser o usuário, o ponto de controle sai da interface. A Vivaldi separa sistema de registro de sistema de decisão e usa a Intuit para mostrar que o crescimento imediato (mais de 85 mil empresas, 80% de retorno) pode conviver com a perda da camada onde a demanda é interpretada. A MKT1 trata o mesmo fenômeno como problema de marketing — cinco tipos de invisibilidade, sendo a nova o produto usado ou comprado por um agente — e recorre a Intel Inside para o antídoto: preferência construída no usuário final impede a substituição por quem intermedia. A a16z completa o triângulo pelo lado da contabilidade, ao mostrar que, com agentes no meio, a pergunta quem é o cliente decide se a mesma operação vale US$ 10 milhões ou US$ 100 milhões de receita anual. São três linguagens — estratégia, marketing e contabilidade — descrevendo um único movimento estrutural.\n\nPor fim, o corpus cobra o preço da genericidade do lado humano, e aqui a lente é mais dura do que o otimismo de adoção sugere. O estudo da Wharton com 2.816 alunos mostra queda de motivação quando o professor delega o preparo à IA, com a explicação de que o profissional perde o estilo próprio — eficiência de produção corroendo valor percebido sem aparecer em indicador de desempenho; a mesma assimetria aparece no estudo de Berkeley citado por Mollick, com produtividade e burnout subindo juntos. Teresa Torres e Pichler, de ângulos diferentes, insistem que o que sustenta decisão não é a cerimônia nem a origem da ideia, mas o loop que permite devolver evidência contrária com segurança. E Reinaldo Ferraz amarra a lente de acessibilidade a essa economia ao medir que texto publicado como imagem obriga o modelo a gastar tokens para recuperar o que a árvore de acessibilidade já entregaria de graça — a mesma semântica que serve o leitor de tela barateia a leitura por máquina. Registre-se a magreza de dois eixos nesta rodada: acessibilidade e marca entraram com dois itens cada, porque o restante do material disponível era tutorial de básico, ensaio sem evidência ou peça promocional.",
+  "tensions": [
+    {
+      "title_ptbr": "Distribuir via assistente é alavanca de crescimento ou entrega do ponto de controle?",
+      "side_a": "A favor de distribuir: os números de curto prazo da Intuit mostram tração real por descoberta orgânica — mais de 85 mil empresas usando QuickBooks dentro do Claude desde o beta de outubro de 2026, cerca de 80% de retorno e clientes conectados adotando folha, pagamentos e contas a pagar em taxa superior à de clientes comparáveis não conectados. A economia que sustenta esse canal também melhorou: a a16z mostra que cache derrubou o preço do token agêntico em quase 90% no ano, tornando o uso por agentes viável em escala, e o guia da Cursor descreve a delegação a agentes como a escada de adoção que as empresas estão de fato subindo.",
+      "side_b": "Contra: a Vivaldi argumenta que a Intuit fica com a transação e cede a decisão — quem interpreta a demanda e enquadra as alternativas acumula o aprendizado, e o lucro econômico pode comprimir por custo de acesso, substituição mais fácil e menos poder de preço mesmo com receita crescendo, no paralelo da Nike e dos varejistas que abriram espaço para Hoka e On. A MKT1 reforça pelo lado da descoberta: quando o agente escolhe, o produto fica invisível, e a única defesa conhecida é construir preferência direta no usuário final, como a Intel fez contra os OEMs — o que exige investimento próprio, não a carona no canal.",
+      "refs": [
+        "https://vivaldigroup.com/intuit-is-giving-away-the-keys-to-its-future",
+        "https://newsletter.mkt1.co/p/invisible-products-part-1",
+        "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+        "https://www.productcompass.pm/p/proactive-ai-agents"
+      ]
+    },
+    {
+      "title_ptbr": "Automatizar a supervisão de agentes reduz custo humano ou apenas o desloca para o risco?",
+      "side_a": "Reduz: o WaOps mostra supervisão automatizada funcionando em produção no WhatsApp, com análise inicial em cerca de cinco minutos, 41% de causa raiz exata (65% incluindo acerto direcional) e alertas 32% mais rápidos quando consultado; e mesmo o estudo crítico de guardrails encontra economia mensurável, com 33,2% das aprovações humanas dispensáveis pelo melhor modelo. O trabalho de governança por linhagem indica o caminho para melhorar isso sem humano no meio: monitorar o histórico de delegação eleva a precisão de 70,5% para 86,8% no benchmark controlado.",
+      "side_b": "Apenas desloca: no mesmo estudo, a economia de 33,2% vem acompanhada de 13,1% dos pedidos recusados por humanos passando adiante, com AUC de no máximo 0,73 — insuficiente para separar risco de forma confiável —, e exigir zero falso negativo elimina a economia. A governança por linhagem perde grande parte da discriminação absoluta fora do benchmark, o WaOps induz a erro em 4% dos alertas, e a Microsoft Research mostra que o mecanismo de controle mais usado, a recusa do próprio modelo, é removível com edição de menos de 0,4% dos pesos sem queda de benchmark. Em conjunto: o custo sai da fila de aprovação e reaparece como risco residual que alguém precisa precificar.",
+      "refs": [
+        "https://arxiv.org/abs/2612.21585v1",
+        "https://arxiv.org/abs/2612.21445v1",
+        "https://arxiv.org/abs/2612.22093v1",
+        "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists"
+      ]
+    }
+  ],
+  "feedback_processed": [],
+  "fetch_report": {
+    "failed_sources": [
+      {
+        "id": "import-ai-jack-clark",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "the-beautiful-mess-john-cutler",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "latitud-newsletter",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "jakob-nielsen-ux-tigers",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "the-convivial-society",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "w3c-wai-news",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "branding-strategy-insider",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "lavca",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "clouded-judgement",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}

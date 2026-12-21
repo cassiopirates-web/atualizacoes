@@ -1,0 +1,248 @@
+{
+  "week": "2026-W52",
+  "generated_at": "2026-12-21T22:03:19.871Z",
+  "items": [
+    {
+      "title_original": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "One Useful Thing",
+      "axis": "ia-aplicada",
+      "tier": "referencia",
+      "synthesis_ptbr": "Mollick documenta projetos abertos que modelos de fronteira levaram do briefing vago ao artefato funcionando — um filme de 49 minutos gerado a partir de ~87.000 linhas de código, um modelo de linguagem simulado em engrenagens e uma análise que cruzou 8,7 milhões de sócios com 11,1 milhões de empresas a partir de 245GB de registros públicos britânicos. O teste sistemático sobre 5.327 tarefas de 806 ocupações do O*NET indica que 52% das entregas em casos comuns e 11% nos mais difíceis saem utilizáveis sem retrabalho humano (42% e 8% quando o juiz é de outro laboratório), e o próprio autor registra as ressalvas: tarefas fictícias, IA julgando IA e recorte restrito aos 28% de tarefas 100% digitais. A consequência estratégica não é corte de pessoal e sim curadoria: o que separa projeto pela metade de projeto pronto virou perícia e gosto, e terceirizar justamente o trabalho rotineiro que forma especialistas desmonta o funil de quem saberá julgar a saída daqui a cinco anos."
+    },
+    {
+      "title_original": "AI Negotiators on eBay: Market Data versus General Intelligence",
+      "url": "https://arxiv.org/abs/2612.31168v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "referencia",
+      "synthesis_ptbr": "Os autores clonaram o mercado real de negociação do eBay Best Offer ajustando um modelo de linguagem sobre milhões de negociações verdadeiras e usaram esse clone como laboratório para treinar e medir negociadores artificiais contra os humanos que operam lá. LLMs de fronteira já superam os negociadores humanos, mas um modelo de 4 bilhões de parâmetros treinado por reforço contra o clone bate tanto os modelos de fronteira quanto os vendedores humanos no papel de vendedor — e a vantagem vem de preço, não de volume de acordos fechados: ele abre mais firme e cede mais tarde, estratégia que os humanos não usam e que as negociações reais mostram compensar. A tese que sustenta o item é a mais consequente para estratégia de produto: dado privado de mercado tende a render ganhos econômicos que a inteligência geral não dissolve, o que inverte a aposta de quem trata o modelo como diferencial e os próprios dados transacionais como custo de armazenamento."
+    },
+    {
+      "title_original": "Who is funding the AI build-out and who  bears the risk?",
+      "url": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
+      "source": "BIS — Bank for International Settlements",
+      "axis": "macro-capital",
+      "tier": "referencia",
+      "synthesis_ptbr": "O BIS rastreia quem carrega a dívida que financia a construção da infraestrutura de IA e chega a uma distribuição desconfortável: bancos e fundos de crédito privado detêm cerca de 30%, seguradoras 18%, fundos de investimento 16%, outros investidores aproximadamente um quinto — e mais de um sexto do total não é atribuível a nenhum detentor identificável. Seguradoras de vida americanas aparecem como financiadoras centrais das securitizações de data centers, instrumentos majoritariamente bem avaliados e lastreados em contratos de locação com grandes empresas de tecnologia, que carregam o mesmo encargo de capital baixo de qualquer dívida de alta nota mas pagam mais que os próprios títulos dessas empresas. Aplicando taxas históricas de perda de episódios de estresse anteriores, as perdas de primeira rodada seriam moderadas para o conjunto das seguradoras e expressivas para algumas individualmente, com amplificação específica de IA capaz de aumentá-las substancialmente — ou seja, o ciclo de capex de IA já é um risco de crédito disperso e parcialmente opaco, não apenas uma aposta de equity."
+    },
+    {
+      "title_original": "AI Exposure and the Rise of Labor Market Pessimism",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism",
+      "source": "Liberty Street Economics — Federal Reserve Bank of New York",
+      "axis": "macro-capital",
+      "tier": "referencia",
+      "synthesis_ptbr": "Cruzando a Survey of Consumer Expectations (janeiro/2013 a junho/2026) com escores de exposição à IA por ocupação do O*NET, o Fed de Nova York mostra que trabalhadores em ocupações mais expostas passaram a divergir dos menos expostos a partir de 2024: em junho de 2026 atribuíam probabilidade quase 3 pontos percentuais maior de demissão involuntária (cerca de 28% acima) e mais de 16 pontos percentuais maior (cerca de 53% acima) de alta do desemprego americano no ano seguinte. A composição ocupacional da amostra não se deslocou no período, o que afasta a explicação de mudança de mix, e os mais expostos são desproporcionalmente mulheres, com diploma superior e renda domiciliar mais alta — o pessimismo chegou primeiro ao topo da escada educacional. O detalhe que importa para liderança é a assimetria: a expectativa sobre o mercado agregado disparou muito mais que a expectativa sobre o próprio emprego, sinal de que a percepção de capacidade da IA está reprecificando a confiança do time antes de qualquer efeito mensurável na folha."
+    },
+    {
+      "title_original": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "https://arxiv.org/abs/2612.31265v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "O estudo separa comunicação, espaço de trabalho compartilhado e mecanismos de integração em enxames de até oito agentes de código, sobre dois modelos de fronteira, dois de pesos abertos, cinco benchmarks e dois harnesses — e descobre que paralelismo não vira progresso cumulativo sozinho: os agentes verificaram o trabalho dos pares em menos de 9% das tarefas, produziram versões concorrentes do mesmo arquivo em até 77% delas e construíram sobre a versão vencedora em no máximo 21% dos casos. O ganho depende de folga de capacidade (oito trabalhadores melhoraram o modelo mais fraco em 32% contra 19% no mais forte), e a alavanca real é organizacional, não comunicacional: restringir a comunicação de enxames de fronteira a pull requests custou menos de 3% de desempenho médio, compartilhar workspace dobrou o resultado, e regras explícitas de propriedade e de parada cortaram mais de 33% do consumo de tokens sem perda. Para quem desenha sistemas multiagente em produção, isso desloca o investimento de protocolos de conversa para contratos de posse de artefato e critérios de encerramento."
+    },
+    {
+      "title_original": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+      "url": "https://arxiv.org/abs/2612.30254v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "citada",
+      "synthesis_ptbr": "Parallax roda a mesma intervenção organizacional em muitos mundos paralelos com condições iniciais idênticas — ambiente baseado em regras determina consequências, agentes LLM encarnam indivíduos e conversam — devolvendo uma distribuição de resultados para comparação quantitativa e os logs de ação e conversa para leitura qualitativa. No estudo de caso sobre adoção de IA, construído com líderes e especialistas comparando seis configurações, as intervenções desenhadas por humanos elevaram o uso médio mas deixaram um grupo preso ao trabalho manual; o agente de descoberta associou esses resistentes a preocupações com reputação profissional e alinhamento com pares e propôs uma recompensa de time que, somada ao incentivo humano de tempo, levou a taxa simulada de retorno à IA após um incidente de 30% para 72%. Os autores são explícitos em não vender previsão: o valor está em expor por que uma política falha com um subgrupo antes de a empresa gastar um trimestre descobrindo isso em campo."
+    },
+    {
+      "title_original": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "url": "https://www.producttalk.org/where-discovery-starts",
+      "source": "Product Talk — Teresa Torres",
+      "axis": "produto-descoberta",
+      "tier": "citada",
+      "synthesis_ptbr": "Torres ataca o motivo recorrente de times travarem no discovery — o chefe já chegou com a solução — invertendo a pergunta: em vez de exigir autonomia como pré-condição, aplique os hábitos de descoberta no escopo que você recebeu, seja ele um produto, um resultado, um espaço de oportunidade, uma oportunidade alvo, uma solução pronta ou uma suposição arriscada, cada um com um ponto de entrada e um conjunto de ferramentas próprios. Entregue uma solução prescrita, o movimento é mapear a história junto com quem a propôs para que o próprio stakeholder enxergue as lacunas, gerar suposições passo a passo do story map, usar o assumption mapping de David Bland para escolher as mais arriscadas e acordar antes do teste como o resultado será avaliado. A consequência prática é política antes de metodológica: escopo cresce com confiança conquistada em resultado visível, e o caminho para ampliá-lo é oferecer alternativas depois que a solução prescrita decepciona e perguntar qual necessidade do cliente estava por trás do pedido original."
+    },
+    {
+      "title_original": "Why AI Shopping Agents Are Problematic",
+      "url": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic",
+      "source": "Knowledge at Wharton",
+      "axis": "branding-tendencias",
+      "tier": "citada",
+      "synthesis_ptbr": "O sexto relatório da série Prompting Science do Wharton Generative AI Labs colocou seis modelos (Claude Haiku 4.5 e Opus 4.8, GPT-5 mini e 5.5, Gemini 3.1 Flash-Lite e 3.5 Flash) para escolher um smartwatch numa grade de oito opções, mais de 200 execuções cada, variando fonte externa única, fontes múltiplas e conflitantes, ordem de apresentação, memória sobre o usuário e formato das chamadas de ferramenta. Acrescentar fontes, reordená-las ou mudar levemente o prompt alterou a recomendação sem padrão discernível, e uma frase de memória do usuário mudou a escolha de alguns modelos mesmo quando um produto era objetivamente superior em preço, nota e número de avaliações — os pesquisadores afirmam não saber por quê. Para marca e go-to-market isso corrói a premissa do SEO clássico: a visibilidade passa a depender do contexto pessoal de cada comprador, testar o próprio produto algumas vezes à mão não revela o comportamento de agentes com memória, e táticas de otimização podem envelhecer em semanas."
+    },
+    {
+      "title_original": "A Violent Rotation Beneath the Surface",
+      "url": "https://tomtunguz.com/half-of-software-gained-no-value-in-2026",
+      "source": "Tomasz Tunguz",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "Sobre 90 empresas públicas de software e IA, o retorno total mediano de 12 meses foi de -0,2% e 46 delas (51,1%) terminaram 2026 estáveis ou em queda — mediana plana que esconde uma rotação severa de valor entre segmentos. A cascata de valor de mercado mostra segurança somando +US$ 467 bilhões com retorno de 115,8% em oito empresas (Palo Alto +150%, Okta +140%, Fortinet +120%) e hyperscalers +US$ 871 bilhões, contra aplicação perdendo US$ 392 bilhões em 38 empresas com retorno de -35,7% — Intuit, HubSpot, monday.com e ServiceNow caindo de 50% a 60% — e semicondutores quase neutros no líquido porque Micron (+282%) compensou a queda de US$ 852 bilhões da NVIDIA. A tese do autor é que orçamento de segurança passou a escalar com atividade de máquinas e agentes em vez de assentos, enquanto o software vendido por assento é exatamente o que a IA reprecifica para baixo; atenção que o texto cita cifras agregadas que não batem com o líquido das tabelas, então use os números por segmento, não as frases de resumo."
+    },
+    {
+      "title_original": "What's in a name? Defining private credit",
+      "url": "https://www.bis.org/publications/bulletin-144-whats-name-defining-private-credit",
+      "source": "BIS — Bank for International Settlements",
+      "axis": "macro-capital",
+      "tier": "citada",
+      "synthesis_ptbr": "Foley-Fisher e Stephanou mostram que crédito privado não tem definição acordada e que cada recorte cobre mutuários, veículos e investidores diferentes, produzindo estimativas de tamanho que vão de US$ 2 trilhões a US$ 40 trilhões — uma dispersão de vinte vezes para a mesma classe de ativo. As definições mais usadas contam apenas quanto certos fundos emprestam, deixando de fora outros provedores de crédito e sem responder quem suporta o risco ao final da cadeia. Os autores sustentam que uma definição internacionalmente consistente é desejável mas insuficiente, porque a métrica correta depende da pergunta de política — e isso importa diretamente para ler o boletim irmão sobre financiamento de IA, em que bancos e fundos de crédito privado aparecem agregados em 30% da dívida."
+    },
+    {
+      "title_original": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+      "url": "https://arxiv.org/abs/2612.31206v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "solida",
+      "synthesis_ptbr": "Usando 1.620 vinhetas de cenários reais de compartilhamento de dados — cada caso de privacidade interdependente pareado com um equivalente sem terceiros envolvidos, com fatores contextuais variados sistematicamente — os autores testam quatro LLMs instruction-tuned de pesos abertos atuando como agentes de privacidade que decidem pelo dono dos dados. Os modelos se mostram em geral conservadores quanto a privacidade e sensíveis a fatores de contexto, e prompting por persona desloca as decisões de forma consistente o bastante para sugerir que a calibragem do agente às preferências do principal é viável. O achado relevante para infraestrutura de confiança é que a decisão do agente afeta terceiros que nunca consentiram, e nenhuma camada de consentimento atual cobre isso — questão de governança a resolver antes de delegar compartilhamento de dados a agentes em produto."
+    },
+    {
+      "title_original": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+      "url": "https://arxiv.org/abs/2612.30988v1",
+      "source": "arXiv — Agentes autônomos e interação humano-IA",
+      "axis": "ia-aplicada",
+      "tier": "solida",
+      "synthesis_ptbr": "Em 192 casos simulados de recuperação de produção envolvendo comprador, fornecedor e transportadora com informação parcial, os autores comparam três arranjos multiagente de LLM contra um benchmark baseado em regras. Agentes sem apoio incorrem em custos operacionais maiores que o benchmark; ferramentas de apoio à decisão reduzem recuperações ineficientes em custo mas aumentam as oportunidades de recuperação perdidas; apoio somado a guardrails de ação baixa o custo abaixo do apoio isolado, embora encontrar o pacote de recuperação de menor custo siga difícil. O resultado útil é o trade-off explícito: restringir o espaço de ação do agente não é gratuito nem neutro, e vale desenhar a métrica de avaliação para capturar oportunidade perdida, não apenas custo incorrido."
+    },
+    {
+      "title_original": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://www.producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille",
+      "source": "Product Talk — Teresa Torres",
+      "axis": "produto-descoberta",
+      "tier": "solida",
+      "synthesis_ptbr": "Torres e Wille abrem os cadernos de laboratório do ano com números de quem construiu, não de quem opinou: Wille substituiu treze anos de Harvest por um sistema próprio de orçamentos, contatos, horas e notas fiscais conformes à UE com links de pagamento Stripe em cerca de três dias de trabalho e manutenção quase nula, enquanto Torres opera mais de dez produtos de IA em produção usando skills pequenas e escopadas por projeto (commit, backlog, higiene, bump de versão, release log) e mantém há dezoito meses um sistema de tarefas que nunca precisou de alteração. Os fracassos são tão instrutivos quanto: o app de viagem de Torres custou cerca de uma semana de iteração porque ela o especificou como consumidora frustrada em vez de como PM, e a manutenção — não a construção — virou a parte difícil, já que atualização de modelo muda API e comportamento e não é troca de prompt. O padrão que sustenta os casos bem-sucedidos é construir para um único usuário com frustração própria como fonte de especificação, o que mantém o escopo pequeno o bastante para não gerar dívida."
+    },
+    {
+      "title_original": "Adaptation of cultural probes for elderly people with early-stage Alzheimer’s: conceptualization and elaboration",
+      "url": "https://infodesign.emnuvens.com.br/infodesign/article/view/1376",
+      "source": "InfoDesign — Revista Brasileira de Design da Informação",
+      "axis": "design-lideranca",
+      "tier": "solida",
+      "synthesis_ptbr": "A partir de revisão de literatura e estudo de campo, as autoras adaptam a técnica de cultural probes para idosos com Alzheimer em estágio inicial e documentam o artefato resultante: as sondas \"Pensei em você!\", com cinco atividades calibradas às habilidades e preferências dos participantes. O argumento central é que incluir pessoas com demência em pesquisa e design beneficia tanto o resultado quanto os próprios participantes, mas só se o instrumento for adaptado — ética de pesquisa aqui é questão de ferramenta, não apenas de termo de consentimento. Para quem lidera pesquisa, é um caso concreto de como estender discovery a populações hoje excluídas por desenho do método, e a página traz a conceituação e o artefato, não a avaliação de eficácia das sondas em campo.",
+      "latam_note": "Pesquisa brasileira publicada em periódico nacional revisado por pares, com método aplicável diretamente a estudos com idosos no Brasil."
+    },
+    {
+      "title_original": "Inclusion beyond readability: information design and Peircean semiotics in tax assessment notices",
+      "url": "https://infodesign.emnuvens.com.br/infodesign/article/view/1373",
+      "source": "InfoDesign — Revista Brasileira de Design da Informação",
+      "axis": "design-lideranca",
+      "tier": "solida",
+      "synthesis_ptbr": "O artigo propõe o conceito de andaime para o pensamento jurídico para descrever a função epistemológica dos artefatos que mediam a relação entre Estado e cidadão, tomando a Notificação de Lançamento do Imposto de Renda Pessoa Física brasileira como caso e articulando raciocínio diagramático peirciano na leitura de Hoffmann com design da informação e linguagem simples. A tese é que a notificação funciona como diagrama — representação relacional que habilita e limita o que o destinatário consegue inferir — e não como recipiente neutro de regras, o que expõe o limite do legal design convencional ao tratar comunicação jurídica como mera transmissão. A contribuição é conceitual, sem teste de compreensão com usuários, mas reposiciona a pergunta para quem desenha interface de governo e de produto regulado: não \"o texto está legível?\", e sim \"que inferências esta estrutura torna possíveis ou impossíveis para quem a recebe?\".",
+      "latam_note": "Analisa um artefato fiscal brasileiro real, oferecendo base teórica direta para projetos de linguagem simples em comunicação da Receita e de órgãos públicos no país."
+    },
+    {
+      "title_original": "Digital Accessibility Roles and Responsibilities: From Silos to Systems",
+      "url": "https://www.levelaccess.com/blog/digital-accessibility-roles-and-responsibilities",
+      "source": "Level Access",
+      "axis": "acessibilidade",
+      "tier": "solida",
+      "synthesis_ptbr": "O texto destrincha a distribuição de responsabilidade de acessibilidade por função — líder de acessibilidade coordenando sem executar tudo, patrocinador executivo destravando orçamento e cobrando líderes funcionais, produto embutindo critérios de aceite e decisão de release, design cuidando de design system e pesquisa com pessoas com deficiência, conteúdo assumindo alt text e transcrição, desenvolvimento corrigindo causa raiz, QA verificando contra critérios acordados, jurídico e compras fixando exigência contratual de fornecedor, marketing, sucesso do cliente e RH fechando as pontas. A diretriz operacional mais acionável é a cadeia de verificação: cada time confere o próprio trabalho antes de passar ao QA e documenta a decisão para o time seguinte, com guardrails e revisão humana obrigatória sobre design, conteúdo e código gerados por IA. O modelo se apoia no Accessibility Roles and Responsibilities Mapping do W3C e é em larga medida neutro em relação a fornecedor, mas não apresenta dado próprio que comprove melhor resultado — leia como perspectiva de consultoria, não como pesquisa validada."
+    },
+    {
+      "title_original": "Information design in fact-checking portals: heuristics and cognitive accessibility for aging users",
+      "url": "https://infodesign.emnuvens.com.br/infodesign/article/view/1355",
+      "source": "InfoDesign — Revista Brasileira de Design da Informação",
+      "axis": "acessibilidade",
+      "tier": "solida",
+      "synthesis_ptbr": "Avaliação heurística qualitativa de portais de checagem de fake news em saúde, combinando princípios de carga cognitiva com neuropsicologia do envelhecimento, conclui que as plataformas atuais sobrecarregam a memória de trabalho com textos densos, usam marcadores de veracidade ambíguos e arriscam agravar erros de monitoramento de fonte e o efeito de verdade implícita. Ou seja, a ferramenta criada para conter desinformação pode reforçá-la justamente no grupo mais vulnerável a ela. As direções propostas — reduzir complexidade visual, fragmentar informação em blocos e dar clareza estrutural — são aplicáveis a qualquer interface que precise comunicar grau de certeza, território que cresce com rótulos de conteúdo gerado por IA.",
+      "latam_note": "Pesquisa brasileira sobre portais de checagem em saúde, diretamente aplicável ao desenho de selos e rótulos de veracidade para público idoso no país."
+    },
+    {
+      "title_original": "A descriptive framework for Plain Language materials analysis: development and demonstration with two Brazilian handbooks",
+      "url": "https://infodesign.emnuvens.com.br/infodesign/article/view/1386",
+      "source": "InfoDesign — Revista Brasileira de Design da Informação",
+      "axis": "acessibilidade",
+      "tier": "solida",
+      "synthesis_ptbr": "As autoras constroem um quadro descritivo de 22 critérios distribuídos em três seções — Relevância e Uso, Localização e Compreensão — cruzando a ABNT NBR ISO 24495-1:2024 de linguagem simples, as variáveis gráficas de Mijksenaar (1997) e as diretrizes de acessibilidade do W3C, e o aplicam a dois manuais de linguagem simples produzidos em períodos distintos. O achado é constrangedor para o próprio campo: design e acessibilidade são tratados de forma desigual nos materiais que promovem linguagem simples, e o quadro torna essas diferenças visíveis e comparáveis. O instrumento é descritivo e os autores apontam o caminho para uma versão avaliativa, mas já serve para auditar material institucional antes de publicá-lo como exemplo de clareza.",
+      "latam_note": "Ancora o instrumento na ABNT NBR ISO 24495-1:2024 e em manuais brasileiros, dando critério normativo nacional para auditar material de linguagem simples."
+    },
+    {
+      "title_original": "Designing inclusive typography for university students with dyslexia",
+      "url": "https://infodesign.emnuvens.com.br/infodesign/article/view/1406",
+      "source": "InfoDesign — Revista Brasileira de Design da Informação",
+      "axis": "acessibilidade",
+      "tier": "solida",
+      "synthesis_ptbr": "O estudo mapeia o hardware, o software e as estratégias que estudantes universitários com dislexia usam para lidar com leitura digital e testa como corpo e espacejamento tipográficos afetam leitura contínua de textos expositivos, medindo velocidade, compreensão, percepção e preferência. Combinações específicas de corpo e espacejamento foram avaliadas como mais atraentes, legíveis e envolventes, e as autoras associam esses atributos a menos estresse e ansiedade relatados e a leitura mais focada e aprofundada. A consequência prática é tratar tipografia como sistema inclusivo de redução de carga mental em material de leitura longa, e não como escolha estética — a página traz apenas o resumo, sem número de participantes nem instrumentos, que ficam no PDF."
+    },
+    {
+      "title_original": "How Poor Representation Can Cost U.S. Media Companies",
+      "url": "https://knowledge.wharton.upenn.edu/article/how-poor-representation-can-cost-u-s-media-companies",
+      "source": "Knowledge at Wharton",
+      "axis": "branding-tendencias",
+      "tier": "solida",
+      "synthesis_ptbr": "O Rebecca Adamson Indigenous Rights Index (RAIRI), criado pela economista indígena Rebecca Adamson e publicado pela iniciativa de impacto e sustentabilidade da Wharton, mede sentimento sobre direitos indígenas por empresa de 2018 a 2025, com pontuação negativa indicando piora reputacional. Os dois casos documentados mostram que gesto simbólico sem mudança material custa caro: a Disney manteve pontuação negativa em 2020 e 2021 com o Stories Matter, que apenas acrescentou avisos a seis filmes de 1941 a 1970 sem alterar conteúdo, chegou à pior pontuação dos EUA em 2022 após uma apresentação com imagética estereotipada no Magic Kingdom e removeu a iniciativa em fevereiro de 2025; a Barnes & Noble lançou as Diverse Editions com 12 clássicos reeditados com capas BIPOC sem contexto, cancelou a campanha após reação e registrou sua pior pontuação, entre os 20% piores do país no ano, além de livros retirados das prateleiras e verba de marketing perdida. Para quem define posicionamento, é evidência de que o passivo reputacional é mensurável e persiste por anos, enquanto o custo financeiro quase nunca é divulgado."
+    },
+    {
+      "title_original": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+      "url": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech",
+      "source": "Crunchbase News",
+      "axis": "macro-capital",
+      "tier": "solida",
+      "synthesis_ptbr": "Novembro de 2026 produziu 23 novos unicórnios, o menor número de qualquer mês do ano, enquanto o board de mais de 1.900 companhias passou a valer cerca de US$ 9,4 trilhões depois que o IPO da Anthropic retirou quase US$ 1 trilhão de valuation privado da conta. A distribuição revela para onde o capital tardio migrou: 8 nos EUA e 7 na Europa, com concentração em deep tech — 13 dos 23 entre defesa, infraestrutura de IA, aeroespacial, robótica e quântica — além de aquisições de peso como Applied Compute pela Palo Alto Networks por US$ 4,5 bilhões e Cresta pela Salesforce por cerca de US$ 2,7 bilhões. O sinal para fundadores de SaaS é que a fronteira do capital de estágio avançado se deslocou de software de aplicação para ativos físicos e de infraestrutura, e que a saída por aquisição estratégica voltou a competir com a próxima rodada."
+    },
+    {
+      "title_original": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+      "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson",
+      "source": "Crunchbase News",
+      "axis": "macro-capital",
+      "tier": "solida",
+      "synthesis_ptbr": "Os fundadores da Permanent Capital Ventures detalham como separam receita de IA que gruda de receita que evapora, e os critérios são operacionais: conversa direta com clientes atuais e prospectivos (mais de dez apresentações em cada uma de duas investidas), reconciliação dos números de receita contra ROI visível para o cliente, disposição de recomendar em nível \"10 ou 11 de 10\", contrato plurianual em vez de mensal, e sobretudo a natureza da compra — decisão de time com orçamento aprovado e contrato assinado sustenta, compra no cartão de crédito sem aval da gestão termina rápido. A pergunta que estrutura a diligência é como seriam os próximos 100 clientes dados os 10 primeiros, e o deslocamento de incumbente conta porque cria dependência. Com 12 a 14 investimentos por fundo em 2,5 a 3 anos sobre fundos de US$ 150 e US$ 200 milhões, a seletividade explica por que velocidade de vendas sozinha não compra convicção."
+    }
+  ],
+  "convergences_ptbr": "O eixo que organiza a semana é a passagem da capacidade bruta de IA para a questão de quem organiza, verifica e paga por ela. O estudo de enxames de agentes de código encontra o mesmo gargalo que o texto de Mollick descreve do lado humano: capacidade sobra, coordenação falta. Agentes verificam o trabalho dos pares em menos de 9% das tarefas e produzem versões concorrentes do mesmo arquivo em até 77% delas, enquanto regras explícitas de propriedade e parada cortam um terço do consumo de tokens sem perda de desempenho; Mollick, olhando o lado humano, conclui que o que separa projeto pela metade de projeto pronto virou perícia e gosto. Nos dois casos o ganho não vem de mais inteligência e sim de contrato de responsabilidade — quem é dono do artefato, quem verifica, quando se para. A pesquisa de coordenação em cadeia de suprimentos fecha o argumento mostrando o preço dessa disciplina: guardrails baixam custo mas aumentam oportunidade de recuperação perdida.\n\nHá um ciclo de retroalimentação completo visível entre os itens de capital. O boletim do BIS rastreia quem financia a construção da infraestrutura de IA e encontra bancos e fundos de crédito privado com 30% da dívida, seguradoras com 18% e mais de um sexto do total sem detentor identificável — e o boletim irmão sobre crédito privado explica por que esse \"30%\" é escorregadio, já que a mesma classe de ativo admite estimativas de US$ 2 trilhões a US$ 40 trilhões conforme a definição. Esse capital vira capex, o capex vira capacidade, e a capacidade reprecifica o mercado: metade das 90 empresas públicas de software terminou 2026 estável ou em queda, com software de aplicação perdendo US$ 392 bilhões e retorno de -35,7% enquanto segurança rendeu 115,8%, porque orçamento de segurança escala com atividade de máquinas e agentes em vez de assentos. Na ponta final, o Fed de Nova York mede o efeito na percepção de quem trabalha: expectativa de alta do desemprego 16 pontos percentuais maior entre os mais expostos à IA. Capital, ferramenta, prática e métrica num circuito único, com a métrica de pessimismo correndo à frente de qualquer efeito observável na folha.\n\nO nódulo mais interessante liga IA aplicada a marca e descoberta de produto pela via do dado proprietário. O trabalho sobre negociadores no eBay conclui que dados privados de mercado rendem ganhos que a inteligência geral não dissolve, e o estudo da Wharton sobre agentes de compra mostra o outro lado da mesma moeda: quando o agente intermedia a decisão, pequenas mudanças de fonte, ordem ou memória do usuário trocam a recomendação sem padrão discernível, mesmo havendo um produto objetivamente superior em preço e avaliação. Junto, isso desloca a pergunta de go-to-market de \"como ranqueio\" para \"que dado meu o agente não consegue obter em outro lugar\". O caso do índice RAIRI adiciona a dimensão de passivo: reputação mensurada ano a ano mostra que gesto simbólico sem mudança material deixa rastro que dura anos — contexto que nenhum agente de recomendação captura, mas que o mercado cobra.\n\nNo eixo de acessibilidade e design, a convergência brasileira é metodológica: três pesquisas do InfoDesign e o quadro de papéis de acessibilidade atacam o mesmo problema por ângulos diferentes — a inclusão falha menos por falta de diretriz e mais por falta de instrumento e de dono. O quadro de 22 critérios para material de linguagem simples descobre que design e acessibilidade são tratados de forma desigual nos próprios manuais que pregam clareza; a avaliação de portais de checagem conclui que a ferramenta criada contra desinformação pode agravá-la no público idoso; a adaptação de cultural probes mostra que incluir pessoas com Alzheimer exige refazer o instrumento de pesquisa, não só o termo de consentimento; e a releitura das notificações de imposto de renda como diagrama desloca a pergunta de \"o texto está legível\" para \"que inferências esta estrutura permite\". A ponte com o eixo de IA é direta e aparece no modelo de responsabilidade: a recomendação de exigir revisão humana obrigatória sobre design, conteúdo e código gerados por IA é a mesma lógica de contrato de verificação que o estudo de enxames encontrou faltando entre agentes.",
+  "tensions": [
+    {
+      "title_ptbr": "Inteligência geral ou dado proprietário de mercado: onde fica a vantagem durável?",
+      "side_a": "O estudo de negociadores no eBay sustenta que o dado privado do mercado é a vantagem: um modelo de 4 bilhões de parâmetros treinado por reforço contra um clone construído sobre milhões de negociações reais supera tanto LLMs de fronteira quanto vendedores humanos no papel de vendedor, com ganho vindo de preço e não de volume de acordos, e os autores concluem que dados privados de mercado devem render ganhos que a inteligência geral não dissolve.",
+      "side_b": "Os experimentos de Mollick empurram na direção oposta: modelos de fronteira genéricos, sem qualquer dado de domínio, entregaram 52% das tarefas comuns e 11% das mais difíceis em estado utilizável sem retrabalho humano, sobre 5.327 tarefas de 806 ocupações, e executaram projetos abertos como cruzar 8,7 milhões de sócios com 11,1 milhões de empresas a partir de 245GB de registros — sugerindo que capacidade geral crescente absorve boa parte do que hoje se atribui a dado especializado.",
+      "refs": [
+        "https://arxiv.org/abs/2612.31168v1",
+        "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+      ]
+    },
+    {
+      "title_ptbr": "Restringir o espaço de ação do agente sai de graça ou cobra desempenho?",
+      "side_a": "O estudo de enxames descentralizados indica que a restrição é praticamente gratuita: limitar a comunicação de enxames de fronteira a pull requests custou menos de 3% de desempenho médio, e regras explícitas de propriedade e de parada cortaram mais de 33% do consumo de tokens preservando o resultado — disciplina organizacional como ganho líquido.",
+      "side_b": "A simulação de recuperação de cadeia de suprimentos mostra a conta oposta em 192 casos com informação parcial: ferramentas de apoio à decisão reduziram recuperações ineficientes em custo mas aumentaram as oportunidades de recuperação perdidas, e mesmo com guardrails somados ao apoio encontrar o pacote de menor custo seguiu difícil — restringir ação troca um tipo de erro por outro em vez de eliminá-lo.",
+      "refs": [
+        "https://arxiv.org/abs/2612.31265v1",
+        "https://arxiv.org/abs/2612.30988v1"
+      ]
+    }
+  ],
+  "feedback_processed": [],
+  "fetch_report": {
+    "failed_sources": [
+      {
+        "id": "import-ai-jack-clark",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "the-beautiful-mess-john-cutler",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "latitud-newsletter",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "jakob-nielsen-ux-tigers",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "the-convivial-society",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "w3c-wai-news",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "branding-strategy-insider",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "lavca",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "clouded-judgement",
+        "error": "HTTP 403"
+      }
+    ]
+  }
+}

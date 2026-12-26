@@ -19,6 +19,8 @@ Mantenha credenciais e dados privados fora do repositório. Preserve o históric
 
 `npm run collect` acessa fontes externas e grava dados. `npm run build` recria `dist/`. `npm run package:extension` gera ícones e um ZIP em `store/`. A publicação no GitHub Pages tem gatilhos próprios em `.github/workflows/deploy-pages.yml`.
 
+O navegador guarda o endereço da pasta `extension/` quando ela é carregada sem pacote. Se o repositório mudar de lugar, a nova aba dá erro até a extensão ser removida e carregada de novo.
+
 ## Como conferir
 
 Valide o JSON pelo contrato do passo 10 da curadoria. Para uma mudança no site, rode `npm run build` e confira a edição atual e o arquivo de semanas. Para revisar apenas a sintaxe, use `node --check site/template.mjs`.
